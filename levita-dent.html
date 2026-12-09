@@ -1,0 +1,1593 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Левита-Дент: стоматология в Братске на проспекте Ленина, 35</title>
+<meta name="description" content="Лечение зубов, имплантация, протезирование, ортодонтия и детская стоматология в Братске. Онлайн-запись и открытый прайс.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#17512B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-32%20-32%2064%2066%22%20%3E%0A%3Cg%20fill%3D%22%2317512B%22%3E%0A%3Cpath%20id%3D%22lf-x%22%20d%3D%22M0%20-3%20C%20-3%20-9%20-15%20-11%20-15%20-20%20C%20-15%20-27%20-6%20-30%200%20-23%20C%206%20-30%2015%20-27%2015%20-20%20C%2015%20-11%203%20-9%200%20-3%20Z%22/%3E%0A%3Cuse%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%20href%3D%22%23lf-x%22%20transform%3D%22rotate%2890%29%22/%3E%3Cuse%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%20href%3D%22%23lf-x%22%20transform%3D%22rotate%28180%29%22/%3E%3Cuse%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%20href%3D%22%23lf-x%22%20transform%3D%22rotate%28270%29%22/%3E%0A%3C/g%3E%0A%3Cpath%20d%3D%22M-5.5%20-21.5%20C%20-5.5%20-25%20-2%20-25.5%200%20-23.5%20C%202%20-25.5%205.5%20-25%205.5%20-21.5%20C%205.5%20-18%203.8%20-16%203.2%20-12.5%20C%202.8%20-10.5%201.4%20-10.6%201%20-12.5%20L%200%20-15.5%20L%20-1%20-12.5%20C%20-1.4%20-10.6%20-2.8%20-10.5%20-3.2%20-12.5%20C%20-3.8%20-16%20-5.5%20-18%20-5.5%20-21.5%20Z%22%20fill%3D%22none%22%20stroke%3D%22%23EEF3EA%22%20stroke-width%3D%221.3%22%20stroke-linejoin%3D%22round%22/%3E%0A%3Cpath%20d%3D%22M3%203%20C%209%209%2015%2016%2022%2027%22%20fill%3D%22none%22%20stroke%3D%22%2317512B%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22/%3E%0A%3C/svg%3E" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Lora:ital,wght@0,500;0,600;1,500&amp;display=swap">
+<style>
+/* Левита-Дент: концепт сайта. Дизайн-токены в :root */
+:root {
+  /* Цвет */
+  --bg: #F6F9F4;          /* основной фон: почти белый с зелёным оттенком */
+  --bg-alt: #E9F1E5;      /* фон чередующихся секций */
+  --surface: #FDFEFC;     /* панели и формы */
+  --ink: #1A2B20;         /* основной текст */
+  --ink-2: #47574C;       /* вторичный текст */
+  --ink-3: #56655B;       /* подписи */
+  --line: #D3DFCE;        /* линии и рамки */
+  --line-strong: #A3B89E;
+  --brand: #17512B;       /* зелёный из логотипа */
+  --brand-ink: #0E3B1E;   /* hover / pressed */
+  --brand-soft: #D6E6D1;
+  --brand-tint: #EDF4EA;
+  --clay: #9A4E25;        /* редкий тёплый акцент */
+  --danger: #A3352A;
+  --on-brand: #FDFEFC;
+
+  /* Шрифты */
+  --font-display: "Lora", Georgia, "Times New Roman", serif;
+  --font-text: "Golos Text", "PT Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+
+  /* Кегли */
+  --fs-xs: 0.8125rem;   /* 13 */
+  --fs-s: 0.9375rem;    /* 15 */
+  --fs-m: 1.0625rem;    /* 17 базовый */
+  --fs-l: 1.25rem;      /* 20 */
+  --fs-xl: 1.625rem;    /* 26 */
+  --fs-2xl: 2.25rem;    /* 36 */
+  --fs-3xl: clamp(2.25rem, 1.4rem + 3.2vw, 3.75rem); /* 36–60 */
+
+  /* Радиусы */
+  --r-s: 3px;
+  --r-m: 6px;
+
+  /* Отступы (шаг 4) */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px;
+  --s-6: 32px; --s-7: 48px; --s-8: 72px; --s-9: 112px;
+
+  --container: 1200px;
+  --gutter: 24px;
+  --header-h: 72px;
+  --ease: cubic-bezier(.2, .6, .2, 1);
+  --t-fast: 140ms;
+  --t-base: 220ms;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--header-h) + 16px); }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 var(--fs-m)/1.55 var(--font-text);
+  text-rendering: optimizeLegibility;
+}
+img, svg { display: block; max-width: 100%; }
+a { color: var(--brand); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { color: var(--brand-ink); text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; border-radius: 2px; }
+h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 500; line-height: 1.15; margin: 0 0 var(--s-4); letter-spacing: -0.01em; color: var(--ink); }
+h1 { font-size: var(--fs-3xl); }
+h2 { font-size: var(--fs-2xl); }
+h3 { font-size: var(--fs-xl); }
+h4 { font-size: var(--fs-l); }
+p { margin: 0 0 var(--s-4); }
+ul, ol { margin: 0; padding: 0; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: 16px; top: -60px; background: var(--brand); color: var(--on-brand); padding: 8px 14px; z-index: 100; }
+.skip:focus { top: 12px; }
+
+.container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); }
+.section { padding: var(--s-8) 0; }
+.section--alt { background: var(--bg-alt); }
+.section--tight { padding: var(--s-7) 0; }
+.lead { font-size: var(--fs-l); color: var(--ink-2); max-width: 40em; }
+.muted { color: var(--ink-3); }
+.small { font-size: var(--fs-s); }
+.xsmall { font-size: var(--fs-xs); }
+
+/* Подпись секции в стиле логотипа: текст между тонкими линиями */
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-size: var(--fs-xs); letter-spacing: .14em; text-transform: uppercase;
+  color: var(--brand); font-weight: 500; margin: 0 0 var(--s-4);
+}
+.eyebrow::before, .eyebrow::after { content: ""; width: 28px; height: 1px; background: currentColor; opacity: .6; }
+.eyebrow--plain::before, .eyebrow--plain::after { display: none; }
+
+.section-head { display: flex; justify-content: space-between; align-items: end; gap: var(--s-5); margin-bottom: var(--s-6); flex-wrap: wrap; }
+.section-head h2 { margin: 0; max-width: 18em; }
+
+/* Кнопки */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 0 22px; border-radius: var(--r-m);
+  font: 500 var(--fs-m)/1 var(--font-text); text-decoration: none; cursor: pointer;
+  border: 1px solid transparent; transition: background var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease), color var(--t-fast) var(--ease);
+}
+.btn:hover { text-decoration: none; }
+.btn-primary { background: var(--brand); color: var(--on-brand); }
+.btn-primary:hover { background: var(--brand-ink); color: var(--on-brand); }
+.btn-primary:active { transform: translateY(1px); }
+.btn-ghost { background: transparent; color: var(--brand); border-color: var(--line-strong); }
+.btn-ghost:hover { border-color: var(--brand); color: var(--brand-ink); }
+.btn-sm { min-height: 40px; padding: 0 16px; font-size: var(--fs-s); }
+.btn[disabled], .btn[aria-disabled="true"] { background: var(--line); color: var(--ink-3); cursor: not-allowed; }
+.btn.is-loading { pointer-events: none; opacity: .8; }
+.btn.is-loading::after { content: ""; width: 14px; height: 14px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin .7s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.link-more { font-weight: 500; }
+
+/* Шапка */
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(253, 254, 252, .97); border-bottom: 1px solid var(--line); }
+.header-row { display: flex; align-items: center; gap: var(--s-5); min-height: var(--header-h); }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--brand); flex-shrink: 0; }
+.brand:hover { color: var(--brand); }
+.brand-mark { width: 40px; height: 40px; }
+.brand-word { display: flex; flex-direction: column; align-items: center; line-height: 1; }
+.brand-name { font-family: var(--font-display); font-size: 1.4rem; letter-spacing: .06em; text-transform: uppercase; }
+.brand-sub { display: flex; align-items: center; gap: 6px; font-size: .62rem; letter-spacing: .3em; text-transform: uppercase; margin-top: 3px; padding-left: .3em; }
+.brand-sub::before, .brand-sub::after { content: ""; width: 14px; height: 1px; background: currentColor; }
+.main-nav { margin-left: auto; }
+.main-nav ul { list-style: none; display: flex; gap: 4px; }
+.main-nav a { display: block; padding: 10px 12px; color: var(--ink); text-decoration: none; font-size: var(--fs-s); border-radius: var(--r-s); }
+.main-nav a:hover { color: var(--brand); text-decoration: underline; }
+.main-nav a[aria-current="page"] { color: var(--brand); font-weight: 500; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.nav-mobile-extra { display: none; }
+.header-actions { display: flex; align-items: center; gap: var(--s-4); }
+.header-contact { display: flex; flex-direction: column; align-items: flex-end; line-height: 1.25; }
+.header-phone { color: var(--ink); text-decoration: none; font-weight: 500; white-space: nowrap; }
+.open-status { font-size: var(--fs-xs); color: var(--ink-3); white-space: nowrap; }
+.open-status.is-open { color: var(--brand); }
+.open-status.is-open::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--brand); margin-right: 6px; vertical-align: 1px; }
+.nav-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line-strong); background: transparent; border-radius: var(--r-m); cursor: pointer; position: relative; }
+.nav-toggle-bars, .nav-toggle-bars::before, .nav-toggle-bars::after { position: absolute; left: 12px; width: 18px; height: 2px; background: var(--ink); content: ""; transition: transform var(--t-base) var(--ease), opacity var(--t-fast); }
+.nav-toggle-bars { top: 21px; }
+.nav-toggle-bars::before { left: 0; top: -6px; }
+.nav-toggle-bars::after { left: 0; top: 6px; }
+.nav-toggle[aria-expanded="true"] .nav-toggle-bars { background: transparent; }
+.nav-toggle[aria-expanded="true"] .nav-toggle-bars::before { transform: translateY(6px) rotate(45deg); }
+.nav-toggle[aria-expanded="true"] .nav-toggle-bars::after { transform: translateY(-6px) rotate(-45deg); }
+
+/* Хлебные крошки и шапка страницы */
+.page-head { padding: var(--s-7) 0 var(--s-6); background: var(--bg-alt); border-bottom: 1px solid var(--line); }
+.page-head h1 { font-size: clamp(2rem, 1.5rem + 2vw, 3rem); margin-bottom: var(--s-3); }
+.crumbs { font-size: var(--fs-xs); color: var(--ink-3); margin-bottom: var(--s-4); }
+.crumbs a { color: var(--ink-3); }
+
+/* Первый экран */
+.hero { padding: var(--s-8) 0 var(--s-8); border-bottom: 1px solid var(--line); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(320px, 1fr); gap: var(--s-8); align-items: start; }
+.hero h1 { margin-bottom: var(--s-5); }
+.hero h1 em { font-style: italic; color: var(--brand); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: var(--s-3); margin: var(--s-6) 0 var(--s-7); }
+.hero-facts { display: flex; flex-wrap: wrap; gap: var(--s-6); list-style: none; border-top: 1px solid var(--line); padding-top: var(--s-5); }
+.hero-facts li { display: flex; flex-direction: column; }
+.hero-facts b { font-family: var(--font-display); font-weight: 500; font-size: var(--fs-xl); color: var(--ink); }
+.hero-facts span { font-size: var(--fs-s); color: var(--ink-3); }
+
+/* Панель ближайших окон */
+.slots-panel { position: relative; overflow: hidden; background: var(--brand); color: var(--on-brand); border-radius: var(--r-m); padding: var(--s-6) var(--s-5) var(--s-5); --logo-cut: var(--brand); }
+.slots-panel h2 { font-size: var(--fs-l); margin: 0 0 var(--s-1); }
+.slots-panel .muted { font-size: var(--fs-s); margin-bottom: var(--s-4); }
+.slot-list { list-style: none; border-top: 1px solid var(--line); }
+.slot-list li { border-bottom: 1px solid var(--line); }
+.slot-link { display: grid; grid-template-columns: 112px 1fr auto; gap: var(--s-3); align-items: center; padding: 14px 4px; text-decoration: none; color: var(--ink); }
+.slot-link:hover { background: var(--brand-tint); color: var(--ink); text-decoration: none; }
+.slot-when { font-weight: 500; }
+.slot-when small { display: block; font-weight: 400; color: var(--ink-3); font-size: var(--fs-xs); }
+.slot-who { font-size: var(--fs-s); color: var(--ink-2); }
+.slot-go { font-size: var(--fs-s); color: var(--brand); font-weight: 500; }
+.slots-foot { margin: var(--s-4) 0 0; font-size: var(--fs-s); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* Скелетоны */
+.skeleton { position: relative; overflow: hidden; background: var(--bg-alt); border-radius: var(--r-s); color: transparent !important; }
+.skeleton::after { content: ""; position: absolute; inset: 0; transform: translateX(-100%); background: linear-gradient(90deg, transparent, rgba(247, 249, 244, .7), transparent); animation: shimmer 1.2s infinite; }
+@keyframes shimmer { to { transform: translateX(100%); } }
+.skeleton-row { height: 22px; margin: 14px 0; }
+
+/* Ситуации: список вместо карточек */
+.situations { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--s-7); list-style: none; border-top: 1px solid var(--line); }
+.situation { border-bottom: 1px solid var(--line); }
+.situation a { display: grid; grid-template-columns: 1fr auto; gap: 4px var(--s-4); padding: var(--s-5) 0; text-decoration: none; color: var(--ink); }
+.situation a:hover h3 { color: var(--brand); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.situation h3 { font-size: var(--fs-l); margin: 0; }
+.situation p { grid-column: 1 / -1; margin: 0; color: var(--ink-2); font-size: var(--fs-s); max-width: 34em; }
+.situation .price-from { font-size: var(--fs-s); color: var(--ink-2); white-space: nowrap; align-self: baseline; }
+
+/* Первый визит */
+.visit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: var(--s-8); align-items: start; }
+.visit-steps { list-style: none; counter-reset: step; }
+.visit-steps li { display: grid; grid-template-columns: 88px 1fr; gap: var(--s-4); padding: var(--s-4) 0; border-top: 1px solid var(--line-strong); }
+.visit-steps li:last-child { border-bottom: 1px solid var(--line-strong); }
+.visit-steps .t { font-family: var(--font-display); font-size: var(--fs-l); color: var(--brand); }
+.visit-steps h3 { font-family: var(--font-text); font-size: var(--fs-m); font-weight: 600; margin: 0 0 4px; }
+.visit-steps p { margin: 0; color: var(--ink-2); font-size: var(--fs-s); }
+.price-note { border-left: 2px solid var(--clay); padding: 4px 0 4px var(--s-4); color: var(--ink-2); margin-top: var(--s-5); }
+
+/* Таблица цен */
+.price-table { width: 100%; border-collapse: collapse; font-size: var(--fs-m); }
+.price-table caption { text-align: left; font-family: var(--font-display); font-size: var(--fs-xl); padding: 0 0 var(--s-3); }
+.price-table th, .price-table td { text-align: left; padding: 14px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.price-table thead th { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .1em; color: var(--ink-3); font-weight: 500; padding-top: 0; }
+.price-table td.p, .price-table th.p { text-align: right; white-space: nowrap; padding-left: var(--s-5); font-variant-numeric: tabular-nums; }
+.price-table td.p { font-weight: 500; }
+.price-table tr.is-hidden { display: none; }
+.price-table mark { background: var(--brand-soft); color: inherit; padding: 0 1px; }
+.price-group { margin-bottom: var(--s-7); scroll-margin-top: calc(var(--header-h) + 90px); }
+.price-group.is-hidden { display: none; }
+
+.price-tools { position: sticky; top: var(--header-h); z-index: 10; background: var(--bg); padding: var(--s-4) 0; border-bottom: 1px solid var(--line); margin-bottom: var(--s-6); }
+.price-tools-row { display: flex; gap: var(--s-4); align-items: center; flex-wrap: wrap; }
+.search { position: relative; flex: 1 1 280px; max-width: 420px; }
+.search input { padding-left: 14px; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { border: 1px solid var(--line-strong); background: transparent; color: var(--ink); border-radius: var(--r-s); padding: 7px 12px; font: 400 var(--fs-s)/1.2 var(--font-text); cursor: pointer; }
+.chip:hover { border-color: var(--brand); color: var(--brand); }
+.chip[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
+.empty { padding: var(--s-7) 0; color: var(--ink-2); }
+
+/* Поля форм */
+.field { display: flex; flex-direction: column; gap: 6px; margin-bottom: var(--s-5); }
+.field label, .field .label { font-size: var(--fs-s); font-weight: 500; }
+.field .hint { font-size: var(--fs-xs); color: var(--ink-3); }
+input[type="text"], input[type="tel"], input[type="search"], textarea {
+  width: 100%; min-height: 48px; padding: 12px 14px; border: 1px solid var(--line-strong); border-radius: var(--r-s);
+  background: var(--surface); color: var(--ink); font: 400 var(--fs-m)/1.4 var(--font-text);
+  transition: border-color var(--t-fast);
+}
+textarea { min-height: 96px; resize: vertical; }
+input:hover, textarea:hover { border-color: var(--ink-3); }
+input:focus, textarea:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 1px var(--brand); }
+.field.has-error input, .field.has-error textarea { border-color: var(--danger); }
+.error-text { color: var(--danger); font-size: var(--fs-xs); display: none; }
+.field.has-error .error-text, .check.has-error .error-text { display: block; }
+.check { display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: start; font-size: var(--fs-s); margin-bottom: var(--s-5); }
+.check input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--brand); }
+.check .error-text { grid-column: 2; }
+
+/* Услуги */
+.svc-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: var(--s-8); align-items: start; }
+.toc { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc ol { list-style: none; border-left: 1px solid var(--line); }
+.toc a { display: block; padding: 7px 0 7px 16px; margin-left: -1px; border-left: 2px solid transparent; color: var(--ink-2); text-decoration: none; font-size: var(--fs-s); }
+.toc a:hover { color: var(--brand); }
+.toc a.is-active { border-left-color: var(--brand); color: var(--brand); font-weight: 500; }
+.svc { padding: 0 0 var(--s-8); margin-bottom: var(--s-8); border-bottom: 1px solid var(--line); scroll-margin-top: calc(var(--header-h) + 24px); }
+.svc:last-child { border-bottom: 0; margin-bottom: 0; }
+.svc-cols { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--s-7); margin-top: var(--s-5); }
+.svc-meta { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-6); margin: var(--s-4) 0 var(--s-5); font-size: var(--fs-s); }
+.svc-meta b { display: block; font-weight: 400; color: var(--ink-3); font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .08em; }
+.svc-steps { counter-reset: s; list-style: none; }
+.svc-steps li { counter-increment: s; display: grid; grid-template-columns: 32px 1fr; padding: 8px 0; font-size: var(--fs-s); border-bottom: 1px dashed var(--line); }
+.svc-steps li::before { content: counter(s); font-family: var(--font-display); color: var(--brand); }
+.svc .price-table { font-size: var(--fs-s); }
+.svc-doctors { font-size: var(--fs-s); color: var(--ink-2); margin-top: var(--s-4); }
+
+/* Врачи */
+.doc-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-6) var(--s-5); list-style: none; }
+.doc-mini a { text-decoration: none; color: var(--ink); display: block; }
+.doc-mini a:hover .doc-mini-name { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; }
+.portrait { aspect-ratio: 4 / 5; background: var(--brand-soft); display: grid; place-items: center; border-radius: var(--r-s); position: relative; overflow: hidden; }
+.portrait span { font-family: var(--font-display); font-size: clamp(2.5rem, 2rem + 2vw, 4rem); color: var(--brand); letter-spacing: .04em; }
+.portrait::after { content: "фото врача"; position: absolute; left: 10px; bottom: 8px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.doc-mini-name { font-family: var(--font-display); font-size: var(--fs-l); margin: var(--s-3) 0 2px; line-height: 1.2; }
+.doc-mini-role { font-size: var(--fs-s); color: var(--ink-2); }
+
+.doc-list { list-style: none; }
+.doc { display: grid; grid-template-columns: 220px minmax(0, 1fr) 240px; gap: var(--s-6); padding: var(--s-7) 0; border-bottom: 1px solid var(--line); scroll-margin-top: calc(var(--header-h) + 24px); }
+.doc:first-child { padding-top: 0; }
+.doc h2 { font-size: var(--fs-xl); margin-bottom: 4px; }
+.doc .role { color: var(--brand); font-weight: 500; margin-bottom: var(--s-4); }
+.doc dl { display: grid; grid-template-columns: 140px 1fr; gap: 8px var(--s-4); margin: var(--s-4) 0 0; font-size: var(--fs-s); }
+.doc dt { color: var(--ink-3); }
+.doc dd { margin: 0; }
+.doc-side { font-size: var(--fs-s); }
+.doc-side .days { list-style: none; display: flex; gap: 4px; margin: 8px 0 var(--s-4); }
+.doc-side .days li { width: 32px; height: 32px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: var(--r-s); font-size: var(--fs-xs); color: var(--ink-3); }
+.doc-side .days li.on { border-color: var(--brand); color: var(--brand); font-weight: 600; }
+.doc-filter { margin-bottom: var(--s-6); }
+
+/* Отзывы: честный блок */
+.reviews { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s-8); align-items: center; }
+.rating-big { font-family: var(--font-display); font-size: clamp(4rem, 3rem + 4vw, 6.5rem); line-height: 1; color: var(--brand); }
+.rating-meta { font-size: var(--fs-s); color: var(--ink-2); margin-top: var(--s-2); }
+
+/* Контакты */
+.contacts-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: var(--s-7); }
+.contact-list { list-style: none; }
+.contact-list li { padding: var(--s-4) 0; border-bottom: 1px solid var(--line); }
+.contact-list b { display: block; font-weight: 400; font-size: var(--fs-xs); color: var(--ink-3); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 4px; }
+.hours { border-collapse: collapse; }
+.hours td { padding: 2px 24px 2px 0; }
+.hours tr.is-today td { color: var(--brand); font-weight: 600; }
+.map-frame { width: 100%; min-height: 420px; height: 100%; border: 1px solid var(--line); border-radius: var(--r-s); background: var(--bg-alt); }
+.contacts-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5); }
+.contacts-strip b { display: block; font-weight: 400; font-size: var(--fs-xs); color: var(--ink-3); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 4px; }
+
+/* Документы и тексты */
+.prose { max-width: 46em; }
+.prose h2 { font-size: var(--fs-xl); margin-top: var(--s-7); }
+.prose h3 { font-size: var(--fs-l); margin-top: var(--s-5); }
+.prose ul, .prose ol { padding-left: 1.3em; margin-bottom: var(--s-4); }
+.prose li { margin-bottom: 6px; }
+.doc-table { width: 100%; border-collapse: collapse; font-size: var(--fs-s); margin-bottom: var(--s-5); }
+.doc-table th, .doc-table td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.doc-table th { width: 38%; color: var(--ink-3); font-weight: 400; }
+.placeholder { background: #F3E6D9; color: var(--clay); padding: 0 4px; border-radius: 2px; font-size: .95em; }
+.files { list-style: none; border-top: 1px solid var(--line); }
+.files li { display: flex; justify-content: space-between; gap: var(--s-4); padding: var(--s-4) 0; border-bottom: 1px solid var(--line); }
+.files .meta { color: var(--ink-3); font-size: var(--fs-xs); white-space: nowrap; }
+
+/* Онлайн-запись */
+.booking { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: var(--s-7); align-items: start; }
+.steps-nav { list-style: none; display: flex; gap: 0; margin-bottom: var(--s-6); border-bottom: 1px solid var(--line); counter-reset: st; }
+.steps-nav li { counter-increment: st; padding: 0 0 12px; margin-right: var(--s-6); font-size: var(--fs-s); color: var(--ink-3); border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.steps-nav li::before { content: counter(st) ". "; }
+.steps-nav li.is-current { color: var(--ink); border-bottom-color: var(--brand); font-weight: 500; }
+.steps-nav li.is-done { color: var(--brand); }
+.step { display: none; }
+.step.is-current { display: block; animation: stepIn var(--t-base) var(--ease); }
+@keyframes stepIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.step h2 { font-size: var(--fs-xl); }
+.options { list-style: none; border-top: 1px solid var(--line); }
+.option { border-bottom: 1px solid var(--line); }
+.option label { display: grid; grid-template-columns: 22px 1fr auto; gap: 14px; align-items: start; padding: 16px 8px; cursor: pointer; }
+.option label:hover { background: var(--brand-tint); }
+.option input { width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--brand); }
+.option .t { font-weight: 500; display: block; }
+.option .d { font-size: var(--fs-s); color: var(--ink-2); display: block; margin-top: 2px; }
+.option .aside { font-size: var(--fs-s); color: var(--ink-3); text-align: right; white-space: nowrap; }
+.option input:checked ~ .body .t { color: var(--brand); }
+.option:has(input:checked) label { background: var(--brand-tint); }
+
+.dates { display: flex; gap: 6px; overflow-x: auto; padding: 2px 2px 10px; margin-bottom: var(--s-5); scroll-snap-type: x proximity; }
+.date-btn { flex: 0 0 auto; width: 64px; padding: 10px 0; border: 1px solid var(--line-strong); background: var(--surface); border-radius: var(--r-s); cursor: pointer; text-align: center; font-family: var(--font-text); color: var(--ink); scroll-snap-align: start; }
+.date-btn .wd { display: block; font-size: var(--fs-xs); color: var(--ink-3); text-transform: lowercase; }
+.date-btn .dn { display: block; font-size: var(--fs-l); font-weight: 500; }
+.date-btn .mo { display: block; font-size: 11px; color: var(--ink-3); }
+.date-btn:hover:not([disabled]) { border-color: var(--brand); }
+.date-btn[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
+.date-btn[aria-pressed="true"] .wd, .date-btn[aria-pressed="true"] .mo { color: var(--brand-soft); }
+.date-btn[disabled] { opacity: .45; cursor: not-allowed; background: transparent; }
+.times { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; min-height: 120px; }
+.time-btn { min-height: 52px; border: 1px solid var(--line-strong); background: var(--surface); border-radius: var(--r-s); cursor: pointer; font: 500 var(--fs-m)/1.1 var(--font-text); color: var(--ink); padding: 6px 4px; }
+.time-btn small { display: block; font-size: 11px; font-weight: 400; color: var(--ink-3); margin-top: 3px; }
+.time-btn:hover { border-color: var(--brand); }
+.time-btn[aria-pressed="true"] { background: var(--brand); color: var(--on-brand); border-color: var(--brand); }
+.time-btn[aria-pressed="true"] small { color: var(--brand-soft); }
+.time-skel { min-height: 52px; }
+.step-actions { display: flex; gap: var(--s-3); align-items: center; margin-top: var(--s-6); flex-wrap: wrap; }
+.back-btn { background: none; border: 0; color: var(--ink-2); font: 400 var(--fs-s) var(--font-text); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; padding: 8px 0; }
+.back-btn:hover { color: var(--brand); }
+.summary { position: sticky; top: calc(var(--header-h) + 24px); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-m); padding: var(--s-5); font-size: var(--fs-s); }
+.summary h2 { font-size: var(--fs-l); }
+.summary dl { margin: 0; }
+.summary dt { color: var(--ink-3); font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .08em; margin-top: var(--s-4); }
+.summary dd { margin: 2px 0 0; }
+.summary .empty-v { color: var(--ink-3); }
+.notice { border: 1px solid var(--line-strong); background: var(--brand-tint); padding: var(--s-4) var(--s-5); border-radius: var(--r-s); margin-bottom: var(--s-6); font-size: var(--fs-s); }
+.notice--demo { background: #F3E6D9; border-color: #DDBFA5; }
+.done-box h2 { font-size: var(--fs-2xl); }
+.done-list { list-style: none; border-top: 1px solid var(--line); margin: var(--s-5) 0; }
+.done-list li { display: grid; grid-template-columns: 140px 1fr; gap: var(--s-4); padding: 12px 0; border-bottom: 1px solid var(--line); }
+.done-list b { font-weight: 400; color: var(--ink-3); }
+.error-summary { border-left: 2px solid var(--danger); padding: 4px 0 4px 14px; color: var(--danger); margin-bottom: var(--s-5); font-size: var(--fs-s); }
+
+/* Подвал */
+.site-footer { background: var(--brand); color: var(--brand-soft); padding: var(--s-8) 0 var(--s-6); margin-top: 0; font-size: var(--fs-s); }
+.site-footer a { color: var(--on-brand); }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: var(--s-6); }
+.site-footer h2 { font-family: var(--font-text); font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .12em; color: var(--brand-soft); font-weight: 500; margin-bottom: var(--s-4); }
+.site-footer ul { list-style: none; }
+.site-footer li { margin-bottom: 8px; }
+.site-footer .brand { color: var(--on-brand); margin-bottom: var(--s-4); }
+.footer-phone { font-size: var(--fs-l); font-weight: 500; text-decoration: none; }
+.warning { margin-top: var(--s-7); padding: var(--s-5) 0; border-top: 1px solid rgba(211, 227, 206, .35); border-bottom: 1px solid rgba(211, 227, 206, .35); font-family: var(--font-display); font-size: clamp(1.1rem, .9rem + 1.2vw, 1.75rem); letter-spacing: .04em; text-transform: uppercase; color: var(--on-brand); text-align: center; }
+.footer-bottom { display: flex; justify-content: space-between; gap: var(--s-5); flex-wrap: wrap; margin-top: var(--s-5); font-size: var(--fs-xs); color: var(--brand-soft); }
+
+/* Мобильная панель действий */
+.mobile-bar { display: none; }
+
+/* Адаптив */
+@media (max-width: 1100px) {
+  .header-contact { display: none; }
+  .hero-grid { grid-template-columns: 1fr; gap: var(--s-7); }
+  .slots-panel { max-width: 560px; }
+  .doc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .doc { grid-template-columns: 180px minmax(0, 1fr); }
+  .doc-side { grid-column: 2; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .contacts-strip { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 900px) {
+  :root { --header-h: 64px; --gutter: 20px; }
+  .section { padding: var(--s-7) 0; }
+  .nav-toggle { display: block; }
+  .header-actions .btn { display: none; }
+  .main-nav { position: fixed; inset: var(--header-h) 0 0 0; background: var(--bg); padding: var(--s-5) var(--gutter); transform: translateX(100%); visibility: hidden; transition: transform var(--t-base) var(--ease), visibility 0s linear var(--t-base); overflow-y: auto; }
+  .main-nav.is-open { transform: none; visibility: visible; transition: transform var(--t-base) var(--ease); }
+  .main-nav ul { flex-direction: column; gap: 0; border-top: 1px solid var(--line); }
+  .main-nav li { border-bottom: 1px solid var(--line); }
+  .main-nav a { font-family: var(--font-display); font-size: var(--fs-xl); padding: 16px 0; }
+  .nav-mobile-extra { display: block; margin-top: var(--s-6); }
+  .nav-mobile-extra .btn { width: 100%; margin-top: var(--s-4); }
+  body.nav-open { overflow: hidden; }
+  .situations { grid-template-columns: 1fr; }
+  .visit { grid-template-columns: 1fr; gap: var(--s-6); }
+  .svc-layout { grid-template-columns: 1fr; gap: 0; }
+  .toc { position: static; margin-bottom: var(--s-6); }
+  .toc ol { display: flex; overflow-x: auto; border-left: 0; border-bottom: 1px solid var(--line); gap: 4px; }
+  .toc a { white-space: nowrap; border-left: 0; border-bottom: 2px solid transparent; padding: 8px 10px; margin: 0 0 -1px; }
+  .toc a.is-active { border-bottom-color: var(--brand); }
+  .svc-cols { grid-template-columns: 1fr; gap: var(--s-5); }
+  .booking { grid-template-columns: 1fr; }
+  .summary { position: static; order: -1; }
+  .reviews { grid-template-columns: 1fr; gap: var(--s-5); }
+  .contacts-grid { grid-template-columns: 1fr; }
+  .map-frame { min-height: 320px; }
+  .site-footer { padding-bottom: calc(var(--s-6) + 72px); }
+  .mobile-bar { display: grid; grid-template-columns: 1fr 1.6fr; gap: 8px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--line); }
+  .mobile-bar .btn { min-height: 48px; }
+  body.no-mobile-bar .mobile-bar { display: none; }
+  body.no-mobile-bar .site-footer { padding-bottom: var(--s-6); }
+}
+@media (max-width: 640px) {
+  :root { --gutter: 16px; --fs-2xl: 1.75rem; --fs-xl: 1.375rem; }
+  .hero { padding: var(--s-6) 0 var(--s-7); }
+  .hero-actions .btn { flex: 1 1 100%; }
+  .hero-facts { gap: var(--s-5); }
+  .slot-link { grid-template-columns: 96px 1fr; }
+  .slot-go { display: none; }
+  .doc-grid { grid-template-columns: 1fr 1fr; gap: var(--s-5) var(--s-4); }
+  .doc { grid-template-columns: 1fr; gap: var(--s-4); }
+  .doc .portrait { max-width: 200px; }
+  .doc-side { grid-column: auto; }
+  .doc dl { grid-template-columns: 1fr; gap: 2px; }
+  .doc dt { margin-top: 8px; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .contacts-strip { grid-template-columns: 1fr; }
+  .price-table td.p { padding-left: var(--s-3); }
+  .steps-nav li { margin-right: var(--s-4); }
+  .steps-nav li span { display: none; }
+  .done-list li { grid-template-columns: 1fr; gap: 2px; }
+  .brand-name { font-size: 1.2rem; }
+  .brand-mark { width: 34px; height: 34px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+@media print {
+  .site-header, .mobile-bar, .price-tools, .site-footer, .toc { display: none !important; }
+  body { background: #fff; }
+}
+.site-footer .brand { --logo-cut: var(--brand); }
+
+/* ---------- Зелёно-белая редакция ---------- */
+.hero { background: var(--surface); }
+.slots-panel h2 { color: var(--on-brand); position: relative; }
+.slots-panel .muted { color: var(--brand-soft); position: relative; }
+.slots-panel .slot-list { border-top-color: rgba(253, 254, 252, .22); position: relative; }
+.slots-panel .slot-list li { border-bottom-color: rgba(253, 254, 252, .22); }
+.slots-panel .slot-link { color: var(--on-brand); padding-left: 8px; padding-right: 8px; border-radius: var(--r-s); }
+.slots-panel .slot-link:hover { background: var(--brand-ink); color: var(--on-brand); }
+.slots-panel .slot-when small, .slots-panel .slot-who { color: var(--brand-soft); }
+.slots-panel .slot-go { color: var(--on-brand); text-decoration: underline; text-underline-offset: 3px; }
+.slots-panel .slots-foot { position: relative; }
+.slots-panel .slots-foot a { color: var(--on-brand); }
+.slots-panel .slots-foot .muted { color: var(--brand-soft); }
+.slots-panel .skeleton { background: rgba(253, 254, 252, .14); }
+.slots-panel .skeleton::after { background: linear-gradient(90deg, transparent, rgba(253, 254, 252, .18), transparent); }
+.panel-mark { position: absolute; right: -56px; bottom: -64px; width: 280px; height: 290px; color: var(--on-brand); opacity: .07; pointer-events: none; }
+.panel-mark svg { width: 100%; height: 100%; }
+
+.section--green { background: var(--brand); color: var(--on-brand); --logo-cut: var(--brand); }
+.section--green h2, .section--green h3 { color: var(--on-brand); }
+.section--green .eyebrow { color: var(--brand-soft); }
+.section--green .lead, .section--green p { color: #DCE9D7; }
+.section--green .visit-steps li { border-top-color: rgba(253, 254, 252, .28); }
+.section--green .visit-steps li:last-child { border-bottom-color: rgba(253, 254, 252, .28); }
+.section--green .visit-steps .t { color: var(--brand-soft); }
+.section--green .price-note { border-left-color: #E2B48F; margin-bottom: var(--s-6); }
+.btn-light { background: var(--on-brand); color: var(--brand); }
+.btn-light:hover { background: var(--brand-soft); color: var(--brand-ink); }
+
+.situations { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-m); padding: 0 var(--s-5); }
+.situation:nth-last-child(-n+2) { border-bottom: 0; }
+.situation a { padding: var(--s-5) var(--s-2); }
+.situation .price-from { color: var(--brand); font-weight: 500; }
+.price-table tbody tr:hover td { background: var(--brand-tint); }
+.section--alt .price-table, .svc .price-table { background: var(--surface); }
+.price-table td:first-child, .price-table th:first-child { padding-left: 12px; }
+.price-table td.p, .price-table th.p { padding-right: 12px; }
+.price-group { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-m); padding: var(--s-5) var(--s-4) var(--s-2); }
+.price-group .price-table caption { padding-left: 12px; color: var(--brand); }
+.doc { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-m); padding: var(--s-6) !important; margin-bottom: var(--s-5); }
+.doc-mini .portrait { border: 1px solid var(--line); }
+.reviews { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-m); padding: var(--s-7); }
+.booking .options { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-m); }
+.booking .option:last-child { border-bottom: 0; }
+.site-footer { background: var(--brand-ink); }
+.site-footer .brand { --logo-cut: var(--brand-ink); }
+
+/* Разделы одной страницы */
+.view { display: none; }
+.view.is-active { display: block; animation: viewIn var(--t-base) var(--ease); }
+@keyframes viewIn { from { opacity: 0; } to { opacity: 1; } }
+
+@media (max-width: 900px) {
+  .situation:nth-last-child(2) { border-bottom: 1px solid var(--line); }
+  .reviews { padding: var(--s-5); }
+  .doc { padding: var(--s-5) !important; }
+}
+@media (max-width: 640px) {
+  .situations { padding: 0 var(--s-4); }
+  .price-group { padding: var(--s-4) var(--s-2) var(--s-1); }
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="site-header">
+  <div class="container header-row">
+    <a class="brand " href="#/" aria-label="Левита-Дент, на главную"><svg class="brand-mark" viewBox="-32 -32 64 66" aria-hidden="true" focusable="false">
+<g fill="currentColor">
+<path id="lf-h" d="M0 -3 C -3 -9 -15 -11 -15 -20 C -15 -27 -6 -30 0 -23 C 6 -30 15 -27 15 -20 C 15 -11 3 -9 0 -3 Z"/>
+<use href="#lf-h" transform="rotate(90)"/><use href="#lf-h" transform="rotate(180)"/><use href="#lf-h" transform="rotate(270)"/>
+</g>
+<path d="M-5.5 -21.5 C -5.5 -25 -2 -25.5 0 -23.5 C 2 -25.5 5.5 -25 5.5 -21.5 C 5.5 -18 3.8 -16 3.2 -12.5 C 2.8 -10.5 1.4 -10.6 1 -12.5 L 0 -15.5 L -1 -12.5 C -1.4 -10.6 -2.8 -10.5 -3.2 -12.5 C -3.8 -16 -5.5 -18 -5.5 -21.5 Z" fill="none" stroke="var(--logo-cut, #EEF3EA)" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M3 3 C 9 9 15 16 22 27" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+</svg><span class="brand-word"><span class="brand-name">Левита</span><span class="brand-sub">дент</span></span></a>
+    <nav class="main-nav" id="main-nav" aria-label="Основное меню">
+      <ul><li><a href="#/uslugi">Услуги</a></li><li><a href="#/ceny">Цены</a></li><li><a href="#/vrachi">Врачи</a></li><li><a href="#/kontakty">Контакты</a></li><li><a href="#/dokumenty">Документы</a></li></ul>
+      <div class="nav-mobile-extra">
+        <p class="small"><span data-open-status class="open-status"></span><br>Пн–пт 10:00–19:00, сб 10:00–17:00</p>
+        <a class="header-phone" href="tel:+79500500685">+7 950 050-06-85</a>
+        <a class="btn btn-primary" href="#/zapis">Записаться онлайн</a>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="header-contact">
+        <a class="header-phone" href="tel:+79500500685">+7 950 050-06-85</a>
+        <span class="open-status" data-open-status></span>
+      </div>
+      <a class="btn btn-primary btn-sm" href="#/zapis">Записаться</a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false"><span class="sr-only">Открыть меню</span><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="view" id="view-home" data-view="" data-title="Левита-Дент: стоматология в Братске на проспекте Ленина, 35">
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">Братск · проспект Ленина, 35</p>
+      <h1>Персональная стоматология: <em>один лечащий врач</em> от первого снимка до результата</h1>
+      <p class="lead">Лечим, протезируем, ставим импланты и принимаем детей. План лечения и смету вы получаете на руки до того, как мы начнём.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#/zapis">Выбрать время приёма</a>
+        <a class="btn btn-ghost" href="tel:+79500500685">+7 950 050-06-85</a>
+      </div>
+      <ul class="hero-facts">
+        <li><b>с 2007 года</b><span>работаем в Братске</span></li>
+        <li><b>4,5</b><span>180 оценок на 2ГИС</span></li>
+        <li><b>7 врачей</b><span>от терапевта до ортодонта</span></li>
+      </ul>
+    </div>
+    <aside class="slots-panel" aria-labelledby="slots-title">
+      <span class="panel-mark" aria-hidden="true"><svg class="brand-mark" viewBox="-32 -32 64 66" aria-hidden="true" focusable="false">
+<g fill="currentColor">
+<path id="lf-w" d="M0 -3 C -3 -9 -15 -11 -15 -20 C -15 -27 -6 -30 0 -23 C 6 -30 15 -27 15 -20 C 15 -11 3 -9 0 -3 Z"/>
+<use href="#lf-w" transform="rotate(90)"/><use href="#lf-w" transform="rotate(180)"/><use href="#lf-w" transform="rotate(270)"/>
+</g>
+<path d="M-5.5 -21.5 C -5.5 -25 -2 -25.5 0 -23.5 C 2 -25.5 5.5 -25 5.5 -21.5 C 5.5 -18 3.8 -16 3.2 -12.5 C 2.8 -10.5 1.4 -10.6 1 -12.5 L 0 -15.5 L -1 -12.5 C -1.4 -10.6 -2.8 -10.5 -3.2 -12.5 C -3.8 -16 -5.5 -18 -5.5 -21.5 Z" fill="none" stroke="var(--logo-cut, #EEF3EA)" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M3 3 C 9 9 15 16 22 27" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+</svg></span>
+      <h2 id="slots-title">Ближайшее свободное время</h2>
+      <p class="muted">Нажмите на время, и оно подставится в запись.</p>
+      <ul class="slot-list" data-nearest aria-busy="true" aria-live="polite"><li><div class="skeleton skeleton-row"></div></li><li><div class="skeleton skeleton-row"></div></li><li><div class="skeleton skeleton-row"></div></li><li><div class="skeleton skeleton-row"></div></li></ul>
+      <p class="slots-foot"><a class="link-more" href="#/zapis">Всё расписание на 2 недели</a><span class="muted">время по Братску</span></p>
+    </aside>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><div><p class="eyebrow">С чем приходят</p><h2>Расскажите, что беспокоит, и мы подскажем, к кому записаться</h2></div><a class="link-more" href="#/uslugi">Все услуги</a></div>
+    <ul class="situations"><li class="situation"><a href="#/uslugi/therapy"><h3>Болит зуб</h3><span class="price-from">от 4 300 ₽</span><p>Снимем боль в день обращения, сделаем снимок и скажем, можно ли сохранить зуб.</p></a></li><li class="situation"><a href="#/uslugi/implant"><h3>Не хватает зуба</h3><span class="price-from">от 32 000 ₽</span><p>Имплант или мост: сравним варианты по сроку и цене на одной консультации.</p></a></li><li class="situation"><a href="#/uslugi/prosthetics"><h3>Старые коронки или протез</h3><span class="price-from">от 14 500 ₽</span><p>Заменим коронки, сделаем новый протез. Сначала временная конструкция на примерку.</p></a></li><li class="situation"><a href="#/uslugi/aesthetic"><h3>Хочется ровнее и светлее</h3><span class="price-from">от 7 800 ₽</span><p>Виниры, реставрация, отбеливание. Покажем будущую форму до начала работы.</p></a></li><li class="situation"><a href="#/uslugi/ortho"><h3>Неправильный прикус</h3><span class="price-from">от 36 000 ₽</span><p>Брекеты для взрослых и подростков, пластинки для детей с 6 лет.</p></a></li><li class="situation"><a href="#/uslugi/kids"><h3>Ребёнку пора к стоматологу</h3><span class="price-from">от 700 ₽</span><p>Первый визит можно провести как знакомство, без лечения.</p></a></li><li class="situation"><a href="#/uslugi/hygiene"><h3>Давно не было чистки</h3><span class="price-from">от 2 900 ₽</span><p>Профессиональная гигиена за час, плюс рекомендации по домашнему уходу.</p></a></li><li class="situation"><a href="#/uslugi/surgery"><h3>Нужно удалить зуб</h3><span class="price-from">от 2 900 ₽</span><p>В том числе зубы мудрости. После удаления даём памятку и номер врача.</p></a></li></ul>
+  </div>
+</section>
+
+<section class="section section--green">
+  <div class="container visit">
+    <div>
+      <p class="eyebrow">Первый визит</p>
+      <h2>40 минут, после которых понятно, что делать и сколько это стоит</h2>
+      <p class="lead">Консультация терапевта стоит 800 ₽. Если начинаете лечение в течение месяца, сумма идёт в счёт лечения.</p>
+      <p class="price-note">Повторная консультация в течение 30 дней бесплатна. Можно прийти с родственником и задать вопросы ещё раз.</p>
+      <a class="btn btn-light" href="#/zapis?reason=checkup">Записаться на консультацию</a>
+    </div>
+    <ol class="visit-steps">
+      <li><span class="t">10 мин</span><div><h3>Разговор</h3><p>Что беспокоит, какие зубы лечили раньше, есть ли аллергия и хронические болезни.</p></div></li>
+      <li><span class="t">10 мин</span><div><h3>Осмотр и снимки</h3><p>Смотрим все зубы и дёсны. Прицельный снимок делаем в кабинете, результат сразу на экране.</p></div></li>
+      <li><span class="t">15 мин</span><div><h3>План лечения</h3><p>Обычно два варианта: необходимый минимум и полное решение. Объясняем разницу простыми словами.</p></div></li>
+      <li><span class="t">5 мин</span><div><h3>Смета на руки</h3><p>Распечатываем план с ценами. Решение можно принять дома, без спешки.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><div><p class="eyebrow">Врачи</p><h2>Знакомьтесь заранее: образование, стаж и дни приёма</h2></div><a class="link-more" href="#/vrachi">Все 7 врачей</a></div>
+    <ul class="doc-grid"><li class="doc-mini"><a href="#/vrachi/safronova"><div class="portrait" role="img" aria-label="Место для фотографии: Ирина Викторовна Сафронова"><span>ИС</span></div><p class="doc-mini-name">Ирина Викторовна Сафронова</p><p class="doc-mini-role">Главный врач, стоматолог-терапевт, стаж 24 года</p></a></li><li class="doc-mini"><a href="#/vrachi/guselnikov"><div class="portrait" role="img" aria-label="Место для фотографии: Андрей Николаевич Гусельников"><span>АГ</span></div><p class="doc-mini-name">Андрей Николаевич Гусельников</p><p class="doc-mini-role">Хирург-имплантолог, стаж 18 лет</p></a></li><li class="doc-mini"><a href="#/vrachi/maltsev"><div class="portrait" role="img" aria-label="Место для фотографии: Олег Сергеевич Мальцев"><span>ОМ</span></div><p class="doc-mini-name">Олег Сергеевич Мальцев</p><p class="doc-mini-role">Стоматолог-ортопед, стаж 16 лет</p></a></li><li class="doc-mini"><a href="#/vrachi/kravets"><div class="portrait" role="img" aria-label="Место для фотографии: Наталья Юрьевна Кравец"><span>НК</span></div><p class="doc-mini-name">Наталья Юрьевна Кравец</p><p class="doc-mini-role">Ортодонт, стаж 13 лет</p></a></li></ul>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container visit">
+    <div>
+      <p class="eyebrow">Цены</p>
+      <h2>Цены открыты, полный прайс на сайте</h2>
+      <p class="lead">В прайсе 64 позиций. Итоговая сумма зависит от плана лечения, её называет врач на консультации.</p>
+      <a class="btn btn-ghost" href="#/ceny">Открыть прайс</a>
+    </div>
+    <table class="price-table"><caption class="sr-only">Популярные услуги</caption><thead><tr><th>Услуга</th><th class="p">Цена</th></tr></thead><tbody><tr><td>Консультация стоматолога-терапевта: осмотр и план лечения</td><td class="p">800 ₽</td></tr><tr><td>Профессиональная гигиена: ультразвук, Air Flow, полировка, фторирование</td><td class="p">5 800 ₽</td></tr><tr><td>Лечение среднего кариеса</td><td class="p">5 400 ₽</td></tr><tr><td>Установка импланта Osstem (Корея)</td><td class="p">32 000 ₽</td></tr><tr><td>Коронка из диоксида циркония</td><td class="p">24 500 ₽</td></tr></tbody></table>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container reviews">
+    <div><div class="rating-big">4,5</div><p class="rating-meta">180 оценок, 107 отзывов на 2ГИС</p></div>
+    <div>
+      <p class="eyebrow">Отзывы</p>
+      <h2>Мы не переносим отзывы на сайт. Читайте их там, где их нельзя отредактировать</h2>
+      <p class="lead">На 2ГИС отзывы оставляют пациенты, а клиника может только отвечать. Там же видно и хорошие, и плохие.</p>
+      <a class="btn btn-ghost" href="https://2gis.ru/bratsk/firm/7178140187101137/tab/reviews" rel="noopener" target="_blank">Читать отзывы на 2ГИС</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt section--tight">
+  <div class="container contacts-strip">
+    <div><b>Адрес</b>Братск, проспект Ленина, 35, 2 этаж</div>
+    <div><b>Телефон</b><a href="tel:+79500500685">+7 950 050-06-85</a></div>
+    <div><b>Режим</b>Пн–пт 10:00–19:00<br>Сб 10:00–17:00, вс выходной</div>
+    <div><b>Как добраться</b><a href="#/kontakty">Карта и маршрут</a></div>
+  </div>
+</section>
+</section>
+<section class="view" id="view-uslugi" data-view="uslugi" data-title="Услуги стоматологии Левита-Дент в Братске">
+<section class="page-head"><div class="container">
+<nav class="crumbs" aria-label="Навигация"><a href="#/">Главная</a> / Услуги</nav>
+<h1>Услуги</h1>
+<p class="lead">Восемь направлений. У каждого описано, как проходит лечение, сколько длится и сколько стоит.</p>
+</div></section>
+<div class="section"><div class="container svc-layout">
+<nav class="toc" aria-label="Разделы услуг"><ol><li><a href="#/uslugi/therapy">Лечение зубов</a></li><li><a href="#/uslugi/hygiene">Профессиональная гигиена</a></li><li><a href="#/uslugi/surgery">Хирургия</a></li><li><a href="#/uslugi/implant">Имплантация</a></li><li><a href="#/uslugi/prosthetics">Протезирование</a></li><li><a href="#/uslugi/aesthetic">Эстетика и виниры</a></li><li><a href="#/uslugi/ortho">Ортодонтия</a></li><li><a href="#/uslugi/kids">Детская стоматология</a></li></ol></nav>
+<div><section class="svc" id="therapy" aria-labelledby="h-therapy">
+<h2 id="h-therapy">Лечение зубов</h2>
+<p class="lead">Кариес, пульпит, перелечивание каналов. Работаем с коффердамом и под увеличением, поэтому пломба держится годами.</p>
+<ul class="svc-meta"><li><b>Длительность</b>от 60 минут</li><li><b>Стоимость</b>от 4 300 ₽</li><li><b>Врачи</b><a href="#/vrachi/safronova">Сафронова И. В.</a>, <a href="#/vrachi/shestakova">Шестакова Д. И.</a></li></ul>
+<div class="svc-cols">
+  <div><p>На первом приёме врач смотрит все зубы, а не только тот, который болит. Вы уходите с планом: что нужно сделать сейчас, что можно отложить и сколько это стоит.</p><p>Каналы лечим за один или два визита. Если зуб уже лечили в другой клинике и он снова беспокоит, перелечиваем и показываем снимок до и после.</p><h3 class="h4" style="font-size:var(--fs-l);margin-top:24px">Как проходит</h3><ol class="svc-steps"><li>Снимаем боль и делаем прицельный снимок</li><li>Обсуждаем варианты лечения и цену</li><li>Лечим под анестезией, зуб изолируем коффердамом</li><li>Контрольный снимок после лечения каналов</li></ol></div>
+  <div><table class="price-table"><caption class="sr-only">Цены: Лечение зубов</caption><thead><tr><th>Услуга</th><th class="p">Цена</th></tr></thead><tbody><tr><td>Аппликационная анестезия</td><td class="p">250 ₽</td></tr><tr><td>Инфильтрационная или проводниковая анестезия</td><td class="p">650 ₽</td></tr><tr><td>Изоляция зуба коффердамом</td><td class="p">700 ₽</td></tr><tr><td>Лечение поверхностного кариеса, пломба из светоотверждаемого композита</td><td class="p">4 300 ₽</td></tr></tbody></table>
+  <p class="small" style="margin-top:12px"><a href="#/ceny/cat-therapy">Все цены раздела</a></p>
+  <a class="btn btn-primary" href="#/zapis?reason=pain">Записаться</a></div>
+</div>
+</section><section class="svc" id="hygiene" aria-labelledby="h-hygiene">
+<h2 id="h-hygiene">Профессиональная гигиена</h2>
+<p class="lead">Снимаем камень и налёт, полируем и покрываем фтором. Раз в полгода этого достаточно, чтобы реже лечить кариес.</p>
+<ul class="svc-meta"><li><b>Длительность</b>около 60 минут</li><li><b>Стоимость</b>от 2 900 ₽</li><li><b>Врачи</b><a href="#/vrachi/popova">Попова М. О.</a></li></ul>
+<div class="svc-cols">
+  <div><p>Чистка занимает около часа. В конце гигиенист показывает, где щётка не справляется, и подбирает ершики или ирригатор под ваши зубы.</p><p>Пациентам с брекетами и имплантами проводим отдельную программу: аккуратнее работаем вокруг замков и шеек имплантов.</p><h3 class="h4" style="font-size:var(--fs-l);margin-top:24px">Как проходит</h3><ol class="svc-steps"><li>Осмотр и оценка дёсен</li><li>Ультразвук: снимаем твёрдый камень</li><li>Air Flow и полировка</li><li>Фторирование и рекомендации по уходу</li></ol></div>
+  <div><table class="price-table"><caption class="sr-only">Цены: Профессиональная гигиена</caption><thead><tr><th>Услуга</th><th class="p">Цена</th></tr></thead><tbody><tr><td>Профессиональная гигиена: ультразвук, Air Flow, полировка, фторирование</td><td class="p">5 800 ₽</td></tr><tr><td>Снятие зубных отложений ультразвуком, обе челюсти</td><td class="p">3 400 ₽</td></tr><tr><td>Air Flow, обе челюсти</td><td class="p">2 900 ₽</td></tr><tr><td>Покрытие фторлаком</td><td class="p">1 100 ₽</td></tr></tbody></table>
+  <p class="small" style="margin-top:12px"><a href="#/ceny/cat-hygiene">Все цены раздела</a></p>
+  <a class="btn btn-primary" href="#/zapis?reason=hygiene">Записаться</a></div>
+</div>
+</section><section class="svc" id="surgery" aria-labelledby="h-surgery">
+<h2 id="h-surgery">Хирургия</h2>
+<p class="lead">Удаление зубов, в том числе зубов мудрости, резекция верхушки корня, пластика уздечки, подготовка кости к имплантации.</p>
+<ul class="svc-meta"><li><b>Длительность</b>от 30 минут</li><li><b>Стоимость</b>от 2 900 ₽</li><li><b>Врачи</b><a href="#/vrachi/guselnikov">Гусельников А. Н.</a></li></ul>
+<div class="svc-cols">
+  <div><p>Перед удалением делаем снимок и заранее говорим, сколько времени займёт процедура. После операции даём письменную памятку и номер врача для вопросов.</p><p>Если зуб можно сохранить, хирург направит к терапевту. Удаляем, когда других вариантов нет.</p><h3 class="h4" style="font-size:var(--fs-l);margin-top:24px">Как проходит</h3><ol class="svc-steps"><li>Снимок и осмотр</li><li>Анестезия и удаление</li><li>Памятка на руки и контроль через 3–5 дней</li></ol></div>
+  <div><table class="price-table"><caption class="sr-only">Цены: Хирургия</caption><thead><tr><th>Услуга</th><th class="p">Цена</th></tr></thead><tbody><tr><td>Удаление зуба, простое</td><td class="p">2 900 ₽</td></tr><tr><td>Удаление зуба, сложное, с разделением корней</td><td class="p">4 800 ₽</td></tr><tr><td>Удаление ретинированного зуба мудрости</td><td class="p">8 900 ₽</td></tr><tr><td>Резекция верхушки корня</td><td class="p">9 500 ₽</td></tr></tbody></table>
+  <p class="small" style="margin-top:12px"><a href="#/ceny/cat-surgery">Все цены раздела</a></p>
+  <a class="btn btn-primary" href="#/zapis?reason=surgery">Записаться</a></div>
+</div>
+</section><section class="svc" id="implant" aria-labelledby="h-implant">
+<h2 id="h-implant">Имплантация</h2>
+<p class="lead">Ставим импланты Osstem и Straumann. Итоговую сумму с коронкой называем на консультации, до начала лечения.</p>
+<ul class="svc-meta"><li><b>Длительность</b>от 3 месяцев до года</li><li><b>Стоимость</b>от 32 000 ₽</li><li><b>Врачи</b><a href="#/vrachi/guselnikov">Гусельников А. Н.</a>, <a href="#/vrachi/maltsev">Мальцев О. С.</a></li></ul>
+<div class="svc-cols">
+  <div><p>Хирург и ортопед планируют лечение вместе: сначала решают, какой будет коронка, затем выбирают положение импланта.</p><p>Если кости мало, предложим синус-лифтинг или костную пластику и честно скажем, насколько это увеличит срок.</p><h3 class="h4" style="font-size:var(--fs-l);margin-top:24px">Как проходит</h3><ol class="svc-steps"><li>Консультация и план на снимке</li><li>Установка импланта</li><li>Приживление от 3 до 6 месяцев</li><li>Формирователь десны и коронка</li></ol></div>
+  <div><table class="price-table"><caption class="sr-only">Цены: Имплантация</caption><thead><tr><th>Услуга</th><th class="p">Цена</th></tr></thead><tbody><tr><td>Установка импланта Osstem (Корея)</td><td class="p">32 000 ₽</td></tr><tr><td>Установка импланта Straumann (Швейцария)</td><td class="p">64 000 ₽</td></tr><tr><td>Установка формирователя десны</td><td class="p">3 600 ₽</td></tr><tr><td>Коронка на имплант, металлокерамика</td><td class="p">27 000 ₽</td></tr></tbody></table>
+  <p class="small" style="margin-top:12px"><a href="#/ceny/cat-implant">Все цены раздела</a></p>
+  <a class="btn btn-primary" href="#/zapis?reason=implant">Записаться</a></div>
+</div>
+</section><section class="svc" id="prosthetics" aria-labelledby="h-prosthetics">
+<h2 id="h-prosthetics">Протезирование</h2>
+<p class="lead">Коронки из металлокерамики, диоксида циркония и E.max, вкладки, съёмные и бюгельные протезы.</p>
+<ul class="svc-meta"><li><b>Длительность</b>от 2 недель</li><li><b>Стоимость</b>от 14 500 ₽</li><li><b>Врачи</b><a href="#/vrachi/maltsev">Мальцев О. С.</a></li></ul>
+<div class="svc-cols">
+  <div><p>Перед постоянной коронкой ставим временную. Вы носите её неделю или две и говорите, что поменять в форме, пока это легко исправить.</p><p>Для съёмных протезов делаем несколько примерок. Если протез натирает, коррекция в первый месяц бесплатна.</p><h3 class="h4" style="font-size:var(--fs-l);margin-top:24px">Как проходит</h3><ol class="svc-steps"><li>Консультация и расчёт сметы</li><li>Подготовка зуба и временная коронка</li><li>Примерка</li><li>Фиксация постоянной конструкции</li></ol></div>
+  <div><table class="price-table"><caption class="sr-only">Цены: Протезирование</caption><thead><tr><th>Услуга</th><th class="p">Цена</th></tr></thead><tbody><tr><td>Коронка металлокерамическая</td><td class="p">14 500 ₽</td></tr><tr><td>Коронка из диоксида циркония</td><td class="p">24 500 ₽</td></tr><tr><td>Коронка керамическая E.max</td><td class="p">27 000 ₽</td></tr><tr><td>Временная коронка</td><td class="p">3 200 ₽</td></tr></tbody></table>
+  <p class="small" style="margin-top:12px"><a href="#/ceny/cat-prosthetics">Все цены раздела</a></p>
+  <a class="btn btn-primary" href="#/zapis?reason=prosthetics">Записаться</a></div>
+</div>
+</section><section class="svc" id="aesthetic" aria-labelledby="h-aesthetic">
+<h2 id="h-aesthetic">Эстетика и виниры</h2>
+<p class="lead">Керамические и композитные виниры, художественная реставрация, отбеливание.</p>
+<ul class="svc-meta"><li><b>Длительность</b>от 2 визитов</li><li><b>Стоимость</b>от 7 800 ₽</li><li><b>Врачи</b><a href="#/vrachi/maltsev">Мальцев О. С.</a>, <a href="#/vrachi/shestakova">Шестакова Д. И.</a></li></ul>
+<div class="svc-cols">
+  <div><p>Прежде чем точить зубы, делаем примерку будущей формы прямо во рту. Если вид не нравится, ничего не меняем.</p><p>Отбеливание подходит не всем. На консультации проверим эмаль и пломбы и скажем, какого результата можно ждать.</p><h3 class="h4" style="font-size:var(--fs-l);margin-top:24px">Как проходит</h3><ol class="svc-steps"><li>Консультация, фото и выбор цвета</li><li>Примерка формы</li><li>Изготовление виниров</li><li>Фиксация</li></ol></div>
+  <div><table class="price-table"><caption class="sr-only">Цены: Эстетика и виниры</caption><thead><tr><th>Услуга</th><th class="p">Цена</th></tr></thead><tbody><tr><td>Винир керамический E.max</td><td class="p">32 000 ₽</td></tr><tr><td>Винир композитный, прямой</td><td class="p">9 500 ₽</td></tr><tr><td>Художественная реставрация переднего зуба</td><td class="p">7 800 ₽</td></tr><tr><td>Кабинетное отбеливание, обе челюсти</td><td class="p">19 000 ₽</td></tr></tbody></table>
+  <p class="small" style="margin-top:12px"><a href="#/ceny/cat-aesthetic">Все цены раздела</a></p>
+  <a class="btn btn-primary" href="#/zapis?reason=aesthetic">Записаться</a></div>
+</div>
+</section><section class="svc" id="ortho" aria-labelledby="h-ortho">
+<h2 id="h-ortho">Ортодонтия</h2>
+<p class="lead">Брекеты для взрослых и подростков, пластинки для детей с 6 лет, ретейнеры после лечения.</p>
+<ul class="svc-meta"><li><b>Длительность</b>от 12 месяцев</li><li><b>Стоимость</b>от 36 000 ₽</li><li><b>Врачи</b><a href="#/vrachi/kravets">Кравец Н. Ю.</a></li></ul>
+<div class="svc-cols">
+  <div><p>На консультации ортодонт делает фото, снимает слепки или сканы и объясняет, сколько продлится лечение и как часто нужно приходить.</p><p>Стоимость брекетов указана за одну челюсть. Плановые визиты оплачиваются отдельно, их цена в прайсе.</p><h3 class="h4" style="font-size:var(--fs-l);margin-top:24px">Как проходит</h3><ol class="svc-steps"><li>Консультация и диагностика</li><li>Установка брекетов или пластинки</li><li>Плановые визиты раз в 4–6 недель</li><li>Снятие и ретейнер</li></ol></div>
+  <div><table class="price-table"><caption class="sr-only">Цены: Ортодонтия</caption><thead><tr><th>Услуга</th><th class="p">Цена</th></tr></thead><tbody><tr><td>Металлическая брекет-система, одна челюсть</td><td class="p">36 000 ₽</td></tr><tr><td>Керамическая брекет-система, одна челюсть</td><td class="p">52 000 ₽</td></tr><tr><td>Плановый визит с активацией брекетов</td><td class="p">2 600 ₽</td></tr><tr><td>Снятие брекетов с полировкой, одна челюсть</td><td class="p">4 500 ₽</td></tr></tbody></table>
+  <p class="small" style="margin-top:12px"><a href="#/ceny/cat-ortho">Все цены раздела</a></p>
+  <a class="btn btn-primary" href="#/zapis?reason=ortho">Записаться</a></div>
+</div>
+</section><section class="svc" id="kids" aria-labelledby="h-kids">
+<h2 id="h-kids">Детская стоматология</h2>
+<p class="lead">Принимаем детей с 3 лет. Лечим молочные зубы, герметизируем фиссуры, следим за прикусом.</p>
+<ul class="svc-meta"><li><b>Длительность</b>30–40 минут</li><li><b>Стоимость</b>от 700 ₽</li><li><b>Врачи</b><a href="#/vrachi/belozerova">Белозёрова Е. А.</a>, <a href="#/vrachi/kravets">Кравец Н. Ю.</a></li></ul>
+<div class="svc-cols">
+  <div><p>Первый визит ребёнка можно провести без лечения: знакомство с врачом и креслом. Так ребёнок привыкает к стоматологу без страха.</p><p>Родитель может находиться в кабинете. Если требуется ортодонт, запишем к нему в тот же день.</p><h3 class="h4" style="font-size:var(--fs-l);margin-top:24px">Как проходит</h3><ol class="svc-steps"><li>Знакомство и осмотр</li><li>Профилактика или лечение</li><li>Рекомендации родителям</li></ol></div>
+  <div><table class="price-table"><caption class="sr-only">Цены: Детская стоматология</caption><thead><tr><th>Услуга</th><th class="p">Цена</th></tr></thead><tbody><tr><td>Осмотр детского стоматолога, адаптационный визит</td><td class="p">700 ₽</td></tr><tr><td>Лечение кариеса молочного зуба</td><td class="p">3 300 ₽</td></tr><tr><td>Лечение пульпита молочного зуба</td><td class="p">5 200 ₽</td></tr><tr><td>Герметизация фиссур, 1 зуб</td><td class="p">2 200 ₽</td></tr></tbody></table>
+  <p class="small" style="margin-top:12px"><a href="#/ceny/cat-kids">Все цены раздела</a></p>
+  <a class="btn btn-primary" href="#/zapis?reason=kids">Записаться</a></div>
+</div>
+</section></div>
+</div></div>
+</section>
+<section class="view" id="view-ceny" data-view="ceny" data-title="Цены на стоматологию в Братске: прайс Левита-Дент">
+<section class="page-head"><div class="container">
+<nav class="crumbs" aria-label="Навигация"><a href="#/">Главная</a> / Цены</nav>
+<h1>Цены</h1>
+<p class="lead">Цены указаны в рублях за единицу услуги. Итоговую стоимость лечения врач называет на консультации и фиксирует в плане.</p>
+</div></section>
+<div class="container">
+  <div class="price-tools" data-price-tools>
+    <div class="price-tools-row">
+      <div class="search"><label class="sr-only" for="price-q">Поиск по прайсу</label><input id="price-q" type="search" placeholder="Найти услугу, например «коронка»" autocomplete="off"></div>
+      <span class="small muted" data-price-count aria-live="polite"></span>
+    </div>
+    <div class="chips" role="group" aria-label="Разделы прайса" style="margin-top:12px"><button type="button" class="chip" data-cat="" aria-pressed="true">Все</button><button type="button" class="chip" data-cat="diag" aria-pressed="false">Консультации и диагностика</button><button type="button" class="chip" data-cat="therapy" aria-pressed="false">Лечение зубов</button><button type="button" class="chip" data-cat="hygiene" aria-pressed="false">Профессиональная гигиена</button><button type="button" class="chip" data-cat="surgery" aria-pressed="false">Хирургия</button><button type="button" class="chip" data-cat="implant" aria-pressed="false">Имплантация</button><button type="button" class="chip" data-cat="prosthetics" aria-pressed="false">Протезирование</button><button type="button" class="chip" data-cat="aesthetic" aria-pressed="false">Эстетика и виниры</button><button type="button" class="chip" data-cat="ortho" aria-pressed="false">Ортодонтия</button><button type="button" class="chip" data-cat="kids" aria-pressed="false">Детская стоматология</button></div>
+  </div>
+  <div class="notice notice--demo">Демо-прайс для концепта. Перед запуском замените на утверждённый прайс клиники с датой вступления в силу.</div>
+  <section class="price-group" id="cat-diag" data-cat="diag"><table class="price-table"><caption>Консультации и диагностика</caption><thead><tr><th scope="col">Услуга</th><th scope="col" class="p">Цена</th></tr></thead><tbody><tr><td>Консультация стоматолога-терапевта: осмотр и план лечения</td><td class="p">800 ₽</td></tr><tr><td>Консультация хирурга-имплантолога с планом лечения</td><td class="p">1 200 ₽</td></tr><tr><td>Консультация ортопеда с расчётом сметы</td><td class="p">1 200 ₽</td></tr><tr><td>Консультация ортодонта</td><td class="p">1 500 ₽</td></tr><tr><td>Повторная консультация в течение 30 дней</td><td class="p">бесплатно</td></tr><tr><td>Прицельный снимок зуба (радиовизиограф)</td><td class="p">450 ₽</td></tr></tbody></table></section><section class="price-group" id="cat-therapy" data-cat="therapy"><table class="price-table"><caption>Лечение зубов</caption><thead><tr><th scope="col">Услуга</th><th scope="col" class="p">Цена</th></tr></thead><tbody><tr><td>Аппликационная анестезия</td><td class="p">250 ₽</td></tr><tr><td>Инфильтрационная или проводниковая анестезия</td><td class="p">650 ₽</td></tr><tr><td>Изоляция зуба коффердамом</td><td class="p">700 ₽</td></tr><tr><td>Лечение поверхностного кариеса, пломба из светоотверждаемого композита</td><td class="p">4 300 ₽</td></tr><tr><td>Лечение среднего кариеса</td><td class="p">5 400 ₽</td></tr><tr><td>Лечение глубокого кариеса с изолирующей прокладкой</td><td class="p">6 600 ₽</td></tr><tr><td>Лечение пульпита, 1 канал (без пломбы)</td><td class="p">7 200 ₽</td></tr><tr><td>Лечение пульпита, 2 канала (без пломбы)</td><td class="p">9 800 ₽</td></tr><tr><td>Лечение пульпита, 3 канала (без пломбы)</td><td class="p">12 900 ₽</td></tr><tr><td>Перелечивание канала после другой клиники, 1 канал</td><td class="p">5 500 ₽</td></tr><tr><td>Лечение периодонтита (без пломбы)</td><td class="p">от 9 500 ₽</td></tr><tr><td>Временная пломба</td><td class="p">650 ₽</td></tr></tbody></table></section><section class="price-group" id="cat-hygiene" data-cat="hygiene"><table class="price-table"><caption>Профессиональная гигиена</caption><thead><tr><th scope="col">Услуга</th><th scope="col" class="p">Цена</th></tr></thead><tbody><tr><td>Профессиональная гигиена: ультразвук, Air Flow, полировка, фторирование</td><td class="p">5 800 ₽</td></tr><tr><td>Снятие зубных отложений ультразвуком, обе челюсти</td><td class="p">3 400 ₽</td></tr><tr><td>Air Flow, обе челюсти</td><td class="p">2 900 ₽</td></tr><tr><td>Покрытие фторлаком</td><td class="p">1 100 ₽</td></tr><tr><td>Гигиена для пациентов с брекетами</td><td class="p">4 900 ₽</td></tr></tbody></table></section><section class="price-group" id="cat-surgery" data-cat="surgery"><table class="price-table"><caption>Хирургия</caption><thead><tr><th scope="col">Услуга</th><th scope="col" class="p">Цена</th></tr></thead><tbody><tr><td>Удаление зуба, простое</td><td class="p">2 900 ₽</td></tr><tr><td>Удаление зуба, сложное, с разделением корней</td><td class="p">4 800 ₽</td></tr><tr><td>Удаление ретинированного зуба мудрости</td><td class="p">8 900 ₽</td></tr><tr><td>Резекция верхушки корня</td><td class="p">9 500 ₽</td></tr><tr><td>Пластика уздечки губы или языка</td><td class="p">4 500 ₽</td></tr><tr><td>Закрытый синус-лифтинг</td><td class="p">24 000 ₽</td></tr><tr><td>Открытый синус-лифтинг</td><td class="p">46 000 ₽</td></tr><tr><td>Костная пластика с материалом</td><td class="p">от 32 000 ₽</td></tr></tbody></table></section><section class="price-group" id="cat-implant" data-cat="implant"><table class="price-table"><caption>Имплантация</caption><thead><tr><th scope="col">Услуга</th><th scope="col" class="p">Цена</th></tr></thead><tbody><tr><td>Установка импланта Osstem (Корея)</td><td class="p">32 000 ₽</td></tr><tr><td>Установка импланта Straumann (Швейцария)</td><td class="p">64 000 ₽</td></tr><tr><td>Установка формирователя десны</td><td class="p">3 600 ₽</td></tr><tr><td>Коронка на имплант, металлокерамика</td><td class="p">27 000 ₽</td></tr><tr><td>Коронка на имплант, диоксид циркония</td><td class="p">38 000 ₽</td></tr><tr><td>Протез на 4 имплантах под ключ, одна челюсть</td><td class="p">от 285 000 ₽</td></tr></tbody></table></section><section class="price-group" id="cat-prosthetics" data-cat="prosthetics"><table class="price-table"><caption>Протезирование</caption><thead><tr><th scope="col">Услуга</th><th scope="col" class="p">Цена</th></tr></thead><tbody><tr><td>Коронка металлокерамическая</td><td class="p">14 500 ₽</td></tr><tr><td>Коронка из диоксида циркония</td><td class="p">24 500 ₽</td></tr><tr><td>Коронка керамическая E.max</td><td class="p">27 000 ₽</td></tr><tr><td>Временная коронка</td><td class="p">3 200 ₽</td></tr><tr><td>Культевая вкладка</td><td class="p">6 200 ₽</td></tr><tr><td>Полный съёмный протез, акрил</td><td class="p">26 000 ₽</td></tr><tr><td>Бюгельный протез</td><td class="p">47 000 ₽</td></tr><tr><td>Нейлоновый протез</td><td class="p">34 000 ₽</td></tr><tr><td>Починка протеза</td><td class="p">от 2 500 ₽</td></tr></tbody></table></section><section class="price-group" id="cat-aesthetic" data-cat="aesthetic"><table class="price-table"><caption>Эстетика и виниры</caption><thead><tr><th scope="col">Услуга</th><th scope="col" class="p">Цена</th></tr></thead><tbody><tr><td>Винир керамический E.max</td><td class="p">32 000 ₽</td></tr><tr><td>Винир композитный, прямой</td><td class="p">9 500 ₽</td></tr><tr><td>Художественная реставрация переднего зуба</td><td class="p">7 800 ₽</td></tr><tr><td>Кабинетное отбеливание, обе челюсти</td><td class="p">19 000 ₽</td></tr><tr><td>Домашнее отбеливание: каппы и гель</td><td class="p">11 000 ₽</td></tr></tbody></table></section><section class="price-group" id="cat-ortho" data-cat="ortho"><table class="price-table"><caption>Ортодонтия</caption><thead><tr><th scope="col">Услуга</th><th scope="col" class="p">Цена</th></tr></thead><tbody><tr><td>Металлическая брекет-система, одна челюсть</td><td class="p">36 000 ₽</td></tr><tr><td>Керамическая брекет-система, одна челюсть</td><td class="p">52 000 ₽</td></tr><tr><td>Плановый визит с активацией брекетов</td><td class="p">2 600 ₽</td></tr><tr><td>Снятие брекетов с полировкой, одна челюсть</td><td class="p">4 500 ₽</td></tr><tr><td>Несъёмный ретейнер, одна челюсть</td><td class="p">6 500 ₽</td></tr><tr><td>Съёмная ретенционная каппа</td><td class="p">5 500 ₽</td></tr></tbody></table></section><section class="price-group" id="cat-kids" data-cat="kids"><table class="price-table"><caption>Детская стоматология</caption><thead><tr><th scope="col">Услуга</th><th scope="col" class="p">Цена</th></tr></thead><tbody><tr><td>Осмотр детского стоматолога, адаптационный визит</td><td class="p">700 ₽</td></tr><tr><td>Лечение кариеса молочного зуба</td><td class="p">3 300 ₽</td></tr><tr><td>Лечение пульпита молочного зуба</td><td class="p">5 200 ₽</td></tr><tr><td>Герметизация фиссур, 1 зуб</td><td class="p">2 200 ₽</td></tr><tr><td>Удаление молочного зуба</td><td class="p">1 900 ₽</td></tr><tr><td>Ортодонтическая пластинка</td><td class="p">13 500 ₽</td></tr><tr><td>Профессиональная чистка для детей</td><td class="p">2 800 ₽</td></tr></tbody></table></section>
+  <p class="empty" data-price-empty hidden>Ничего не нашли. Попробуйте другое слово или позвоните: <a href="tel:+79500500685">+7 950 050-06-85</a>.</p>
+  <p class="small muted" style="padding-bottom:72px">Прайс-лист действует с <span class="placeholder">дд.мм.гггг</span>. Услуги оказываются на основании договора и информированного добровольного согласия. Цены не являются публичной офертой, порядок оплаты описан в <a href="#/dokumenty/contract">договоре</a>.</p>
+</div>
+</section>
+<section class="view" id="view-vrachi" data-view="vrachi" data-title="Врачи стоматологии Левита-Дент">
+<section class="page-head"><div class="container">
+<nav class="crumbs" aria-label="Навигация"><a href="#/">Главная</a> / Врачи</nav>
+<h1>Врачи</h1>
+<p class="lead">У каждого врача указаны образование, стаж и дни приёма. Записаться можно к конкретному специалисту.</p>
+</div></section>
+<div class="section"><div class="container">
+<div class="chips doc-filter" role="group" aria-label="Фильтр по направлению" data-doc-filter><button type="button" class="chip" data-spec="" aria-pressed="true">Все</button><button type="button" class="chip" data-spec="therapy" aria-pressed="false">Лечение зубов</button><button type="button" class="chip" data-spec="surgery" aria-pressed="false">Хирургия</button><button type="button" class="chip" data-spec="implant" aria-pressed="false">Имплантация</button><button type="button" class="chip" data-spec="prosthetics" aria-pressed="false">Протезирование</button><button type="button" class="chip" data-spec="aesthetic" aria-pressed="false">Эстетика и виниры</button><button type="button" class="chip" data-spec="ortho" aria-pressed="false">Ортодонтия</button><button type="button" class="chip" data-spec="kids" aria-pressed="false">Детская стоматология</button><button type="button" class="chip" data-spec="hygiene" aria-pressed="false">Профессиональная гигиена</button></div>
+<ul class="doc-list"><li class="doc" id="safronova" data-spec="therapy diag">
+<div class="portrait" role="img" aria-label="Место для фотографии: Ирина Викторовна Сафронова"><span>ИС</span></div>
+<div><h2>Ирина Викторовна Сафронова</h2><p class="role">Главный врач, стоматолог-терапевт</p><p>Лечит каналы под увеличением и перелечивает зубы после других клиник. Если в работе участвуют несколько врачей, составляет общий план и следит за сроками.</p>
+<dl><dt>Стаж</dt><dd>24 года, с 2002 года</dd><dt>Образование</dt><dd>Иркутский государственный медицинский университет, 2002. Ординатура по терапевтической стоматологии.</dd><dt>Повышение квалификации</dt><dd>Эндодонтия под увеличением (2023), прямые реставрации боковых зубов (2021)</dd><dt>Сертификат</dt><dd><span class="placeholder">номер и срок аккредитации</span></dd></dl></div>
+<div class="doc-side"><b>Дни приёма</b><ul class="days"><li class="on" aria-label="пн: приём">пн</li><li class="" aria-label="вт: нет приёма">вт</li><li class="on" aria-label="ср: приём">ср</li><li class="" aria-label="чт: нет приёма">чт</li><li class="on" aria-label="пт: приём">пт</li><li class="" aria-label="сб: нет приёма">сб</li></ul><p class="muted" data-doc-nearest="safronova">Считаем ближайшее время</p><a class="btn btn-primary btn-sm" href="#/zapis?doctor=safronova">Записаться к врачу</a></div>
+</li><li class="doc" id="guselnikov" data-spec="surgery implant diag">
+<div class="portrait" role="img" aria-label="Место для фотографии: Андрей Николаевич Гусельников"><span>АГ</span></div>
+<div><h2>Андрей Николаевич Гусельников</h2><p class="role">Хирург-имплантолог</p><p>Удаляет сложные зубы и зубы мудрости, ставит импланты Osstem и Straumann. Перед операцией показывает план на снимке и называет итоговую сумму.</p>
+<dl><dt>Стаж</dt><dd>18 лет, с 2008 года</dd><dt>Образование</dt><dd>Иркутский государственный медицинский университет, 2008. Ординатура по хирургической стоматологии.</dd><dt>Повышение квалификации</dt><dd>Имплантация в эстетической зоне (2022), костная пластика и синус-лифтинг (2024)</dd><dt>Сертификат</dt><dd><span class="placeholder">номер и срок аккредитации</span></dd></dl></div>
+<div class="doc-side"><b>Дни приёма</b><ul class="days"><li class="" aria-label="пн: нет приёма">пн</li><li class="on" aria-label="вт: приём">вт</li><li class="" aria-label="ср: нет приёма">ср</li><li class="on" aria-label="чт: приём">чт</li><li class="" aria-label="пт: нет приёма">пт</li><li class="on" aria-label="сб: приём">сб</li></ul><p class="muted" data-doc-nearest="guselnikov">Считаем ближайшее время</p><a class="btn btn-primary btn-sm" href="#/zapis?doctor=guselnikov">Записаться к врачу</a></div>
+</li><li class="doc" id="maltsev" data-spec="prosthetics implant aesthetic diag">
+<div class="portrait" role="img" aria-label="Место для фотографии: Олег Сергеевич Мальцев"><span>ОМ</span></div>
+<div><h2>Олег Сергеевич Мальцев</h2><p class="role">Стоматолог-ортопед</p><p>Восстанавливает зубы коронками, вкладками и протезами, в том числе на имплантах. Делает виниры. Сначала собирает временную конструкцию, чтобы пациент оценил форму до финальной работы.</p>
+<dl><dt>Стаж</dt><dd>16 лет, с 2010 года</dd><dt>Образование</dt><dd>Красноярский государственный медицинский университет им. В. Ф. Войно-Ясенецкого, 2010. Ординатура по ортопедической стоматологии.</dd><dt>Повышение квалификации</dt><dd>Цифровое планирование улыбки (2023), керамические виниры (2022)</dd><dt>Сертификат</dt><dd><span class="placeholder">номер и срок аккредитации</span></dd></dl></div>
+<div class="doc-side"><b>Дни приёма</b><ul class="days"><li class="on" aria-label="пн: приём">пн</li><li class="on" aria-label="вт: приём">вт</li><li class="" aria-label="ср: нет приёма">ср</li><li class="on" aria-label="чт: приём">чт</li><li class="" aria-label="пт: нет приёма">пт</li><li class="" aria-label="сб: нет приёма">сб</li></ul><p class="muted" data-doc-nearest="maltsev">Считаем ближайшее время</p><a class="btn btn-primary btn-sm" href="#/zapis?doctor=maltsev">Записаться к врачу</a></div>
+</li><li class="doc" id="kravets" data-spec="ortho diag">
+<div class="portrait" role="img" aria-label="Место для фотографии: Наталья Юрьевна Кравец"><span>НК</span></div>
+<div><h2>Наталья Юрьевна Кравец</h2><p class="role">Ортодонт</p><p>Ставит брекеты взрослым и подросткам. Ведёт детей с 6 лет на пластинках, если прикус можно поправить без брекетов.</p>
+<dl><dt>Стаж</dt><dd>13 лет, с 2013 года</dd><dt>Образование</dt><dd>Иркутский государственный медицинский университет, 2013. Ординатура по ортодонтии.</dd><dt>Повышение квалификации</dt><dd>Самолигирующие брекет-системы (2021), ранняя ортодонтия у детей (2024)</dd><dt>Сертификат</dt><dd><span class="placeholder">номер и срок аккредитации</span></dd></dl></div>
+<div class="doc-side"><b>Дни приёма</b><ul class="days"><li class="" aria-label="пн: нет приёма">пн</li><li class="on" aria-label="вт: приём">вт</li><li class="" aria-label="ср: нет приёма">ср</li><li class="" aria-label="чт: нет приёма">чт</li><li class="on" aria-label="пт: приём">пт</li><li class="on" aria-label="сб: приём">сб</li></ul><p class="muted" data-doc-nearest="kravets">Считаем ближайшее время</p><a class="btn btn-primary btn-sm" href="#/zapis?doctor=kravets">Записаться к врачу</a></div>
+</li><li class="doc" id="belozerova" data-spec="kids">
+<div class="portrait" role="img" aria-label="Место для фотографии: Екатерина Андреевна Белозёрова"><span>ЕБ</span></div>
+<div><h2>Екатерина Андреевна Белозёрова</h2><p class="role">Детский стоматолог</p><p>Первый визит ребёнка проводит как знакомство: показывает инструменты, считает зубы, бормашину не включает, если ребёнок не готов.</p>
+<dl><dt>Стаж</dt><dd>8 лет, с 2018 года</dd><dt>Образование</dt><dd>Иркутский государственный медицинский университет, 2018. Ординатура по детской стоматологии.</dd><dt>Повышение квалификации</dt><dd>Поведенческая адаптация детей на приёме (2022), лечение молочных зубов (2023)</dd><dt>Сертификат</dt><dd><span class="placeholder">номер и срок аккредитации</span></dd></dl></div>
+<div class="doc-side"><b>Дни приёма</b><ul class="days"><li class="on" aria-label="пн: приём">пн</li><li class="" aria-label="вт: нет приёма">вт</li><li class="on" aria-label="ср: приём">ср</li><li class="" aria-label="чт: нет приёма">чт</li><li class="on" aria-label="пт: приём">пт</li><li class="on" aria-label="сб: приём">сб</li></ul><p class="muted" data-doc-nearest="belozerova">Считаем ближайшее время</p><a class="btn btn-primary btn-sm" href="#/zapis?doctor=belozerova">Записаться к врачу</a></div>
+</li><li class="doc" id="shestakova" data-spec="therapy aesthetic">
+<div class="portrait" role="img" aria-label="Место для фотографии: Дарья Игоревна Шестакова"><span>ДШ</span></div>
+<div><h2>Дарья Игоревна Шестакова</h2><p class="role">Стоматолог-терапевт</p><p>Лечит кариес и восстанавливает передние зубы композитом. Работает в вечерние часы, удобно записываться после работы.</p>
+<dl><dt>Стаж</dt><dd>6 лет, с 2020 года</dd><dt>Образование</dt><dd>Иркутский государственный медицинский университет, 2020. Ординатура по терапевтической стоматологии.</dd><dt>Повышение квалификации</dt><dd>Художественная реставрация передних зубов (2023)</dd><dt>Сертификат</dt><dd><span class="placeholder">номер и срок аккредитации</span></dd></dl></div>
+<div class="doc-side"><b>Дни приёма</b><ul class="days"><li class="" aria-label="пн: нет приёма">пн</li><li class="on" aria-label="вт: приём">вт</li><li class="on" aria-label="ср: приём">ср</li><li class="on" aria-label="чт: приём">чт</li><li class="on" aria-label="пт: приём">пт</li><li class="" aria-label="сб: нет приёма">сб</li></ul><p class="muted" data-doc-nearest="shestakova">Считаем ближайшее время</p><a class="btn btn-primary btn-sm" href="#/zapis?doctor=shestakova">Записаться к врачу</a></div>
+</li><li class="doc" id="popova" data-spec="hygiene">
+<div class="portrait" role="img" aria-label="Место для фотографии: Марина Олеговна Попова"><span>МП</span></div>
+<div><h2>Марина Олеговна Попова</h2><p class="role">Гигиенист стоматологический</p><p>Проводит профессиональную чистку и учит чистить зубы дома под конкретную ситуацию: брекеты, импланты, мосты.</p>
+<dl><dt>Стаж</dt><dd>11 лет, с 2015 года</dd><dt>Образование</dt><dd>Иркутский базовый медицинский колледж, 2015. Специальность «Стоматология профилактическая».</dd><dt>Повышение квалификации</dt><dd>Гигиена у пациентов с имплантами и брекетами (2022)</dd><dt>Сертификат</dt><dd><span class="placeholder">номер и срок аккредитации</span></dd></dl></div>
+<div class="doc-side"><b>Дни приёма</b><ul class="days"><li class="on" aria-label="пн: приём">пн</li><li class="on" aria-label="вт: приём">вт</li><li class="on" aria-label="ср: приём">ср</li><li class="on" aria-label="чт: приём">чт</li><li class="on" aria-label="пт: приём">пт</li><li class="on" aria-label="сб: приём">сб</li></ul><p class="muted" data-doc-nearest="popova">Считаем ближайшее время</p><a class="btn btn-primary btn-sm" href="#/zapis?doctor=popova">Записаться к врачу</a></div>
+</li></ul>
+</div></div>
+</section>
+<section class="view" id="view-zapis" data-view="zapis" data-title="Онлайн-запись к стоматологу: Левита-Дент, Братск">
+<section class="page-head"><div class="container">
+<nav class="crumbs" aria-label="Навигация"><a href="#/">Главная</a> / Онлайн-запись</nav>
+<h1>Онлайн-запись</h1>
+<p class="lead">Четыре шага, около минуты. Время показано по Братску.</p>
+</div></section>
+<div class="section"><div class="container">
+<div class="notice" data-existing hidden><span data-existing-text></span> <button type="button" class="back-btn" data-cancel>Отменить запись</button></div>
+<div class="notice notice--demo">Демо-режим: заявка сохраняется только в этом браузере и в клинику не уходит. В рабочей версии форма подключается к расписанию клиники.</div>
+<div class="booking" data-booking>
+  <div>
+    <ol class="steps-nav" aria-label="Шаги записи">
+      <li class="is-current"><span>Повод</span></li><li><span>Врач</span></li><li><span>Время</span></li><li><span>Контакты</span></li>
+    </ol>
+    <section class="step is-current" data-step="1" aria-labelledby="st1"><h2 id="st1">Что вас беспокоит?</h2>
+      <fieldset style="border:0;padding:0;margin:0"><legend class="sr-only">Повод для визита</legend><ul class="options" data-reasons></ul></fieldset>
+      <div class="step-actions"><button type="button" class="btn btn-primary" data-next-1 disabled>Дальше</button></div>
+      <p class="small muted" style="margin-top:16px">Острая боль или отёк? Позвоните <a href="tel:+79500500685">+7 950 050-06-85</a>, примем в день обращения.</p>
+    </section>
+    <section class="step" data-step="2" aria-labelledby="st2"><h2 id="st2">Выберите врача</h2>
+      <p class="muted">Повод: <span data-reason-title></span></p>
+      <fieldset style="border:0;padding:0;margin:0"><legend class="sr-only">Врач</legend><ul class="options" data-doctors></ul></fieldset>
+      <div class="step-actions"><button type="button" class="btn btn-primary" data-next-2 disabled>Дальше</button><button type="button" class="back-btn" data-back>Назад</button></div>
+    </section>
+    <section class="step" data-step="3" aria-labelledby="st3"><h2 id="st3">Выберите день и время</h2>
+      <div class="dates" data-dates role="group" aria-label="Дата приёма"></div>
+      <p class="label small" style="font-weight:500" data-times-label></p>
+      <div class="times" data-times aria-live="polite"></div>
+      <div class="step-actions"><button type="button" class="btn btn-primary" data-next-3 disabled>Дальше</button><button type="button" class="back-btn" data-back>Назад</button></div>
+    </section>
+    <section class="step" data-step="4" aria-labelledby="st4"><h2 id="st4">Как с вами связаться</h2>
+      <form data-form novalidate>
+        <p class="error-summary" data-errors hidden role="alert"></p>
+        <div class="field"><label for="b-name">Имя</label><input id="b-name" type="text" autocomplete="given-name" aria-describedby="e-name"><span class="error-text" id="e-name">Укажите имя</span></div>
+        <div class="field"><label for="b-phone">Телефон</label><input id="b-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" aria-describedby="h-phone e-phone"><span class="hint" id="h-phone">Позвоним накануне, чтобы подтвердить запись</span><span class="error-text" id="e-phone">Нужно 10 цифр после +7</span></div>
+        <div class="field"><label for="b-comment">Комментарий <span class="muted">(необязательно)</span></label><textarea id="b-comment" aria-describedby="h-comment"></textarea><span class="hint" id="h-comment">Например, удобно ли перезвонить на работе. О самочувствии подробно расскажете врачу на приёме.</span></div>
+        <div class="check"><input id="b-consent" type="checkbox" aria-describedby="e-consent"><label for="b-consent">Даю <a href="#/politika/consent">согласие на обработку персональных данных</a> и подтверждаю, что ознакомлен(а) с <a href="#/politika">политикой</a></label><span class="error-text" id="e-consent">Без согласия мы не можем принять заявку</span></div>
+        <div class="step-actions"><button type="submit" class="btn btn-primary" data-submit>Записаться</button><button type="button" class="back-btn" data-back>Назад</button></div>
+      </form>
+    </section>
+    <section class="step done-box" data-step="5" aria-labelledby="st5" aria-live="polite"><h2 id="st5" data-done-title>Вы записаны</h2>
+      <p class="lead" data-done-text>Администратор позвонит накануне, чтобы подтвердить визит. Возьмите паспорт и снимки, если они есть.</p>
+      <ul class="done-list" data-done-list></ul>
+      <div class="step-actions" data-done-actions><a class="btn btn-primary" data-ics download="levita-dent-priem.ics" href="#">Добавить в календарь</a><a class="btn btn-ghost" href="#/kontakty">Как добраться</a><button type="button" class="back-btn" data-cancel-done>Отменить запись</button></div>
+    </section>
+  </div>
+  <aside class="summary" data-summary-box aria-label="Ваша запись"><h2>Ваша запись</h2><dl data-summary></dl></aside>
+</div>
+</div></div>
+</section>
+<section class="view" id="view-kontakty" data-view="kontakty" data-title="Контакты Левита-Дент: Братск, проспект Ленина, 35">
+<section class="page-head"><div class="container">
+<nav class="crumbs" aria-label="Навигация"><a href="#/">Главная</a> / Контакты</nav>
+<h1>Контакты</h1>
+<p class="lead">Клиника в Центральном районе, на втором этаже дома 35 по проспекту Ленина.</p>
+</div></section>
+<div class="section"><div class="container contacts-grid">
+  <ul class="contact-list">
+    <li><b>Адрес</b>665708, Иркутская область, г. Братск, Центральный район, проспект Ленина, 35, 2 этаж</li>
+    <li><b>Телефон</b><a href="tel:+79500500685" class="footer-phone" style="color:var(--ink)">+7 950 050-06-85</a><br><a href="https://wa.me/79500500685" rel="noopener">Написать в WhatsApp</a></li>
+    <li><b>Режим работы</b><span data-open-status class="open-status"></span>
+      <table class="hours" style="margin-top:8px"><tbody>
+        <tr data-wd="0,1,2,3,4"><td>Пн–пт</td><td>10:00–19:00</td></tr><tr data-wd="5"><td>Суббота</td><td>10:00–17:00</td></tr><tr data-wd="6"><td>Воскресенье</td><td>выходной</td></tr>
+      </tbody></table></li>
+    <li><b>Как найти</b>Вход <span class="placeholder">уточнить: с улицы или со двора</span>, второй этаж. <span class="placeholder">Парковка: уточнить</span>.</li>
+    <li><b>Маршрут</b><a class="btn btn-ghost btn-sm" href="https://2gis.ru/bratsk/firm/7178140187101137" rel="noopener" target="_blank">Открыть в 2ГИС</a></li>
+  </ul>
+  <iframe class="map-frame" title="Карта: Братск, проспект Ленина, 35" src="https://yandex.ru/map-widget/v1/?text=%D0%91%D1%80%D0%B0%D1%82%D1%81%D0%BA%2C%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C%2035&amp;z=16" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div></div>
+</section>
+<section class="view" id="view-dokumenty" data-view="dokumenty" data-title="Документы и лицензия: Левита-Дент">
+<section class="page-head"><div class="container">
+<nav class="crumbs" aria-label="Навигация"><a href="#/">Главная</a> / Документы</nav>
+<h1>Документы и сведения о клинике</h1>
+<p class="lead">Информация, которую медицинская организация публикует для пациентов.</p>
+</div></section>
+<div class="section"><div class="container prose">
+<h2 id="org">Сведения об организации</h2>
+<table class="doc-table"><tbody>
+<tr><th>Полное наименование</th><td>Общество с ограниченной ответственностью стоматологический салон «Левита-Дент»</td></tr>
+<tr><th>ИНН / ОГРН</th><td>3804040295 / 1073804003371</td></tr>
+<tr><th>Дата регистрации</th><td>26.12.2007</td></tr>
+<tr><th>Адрес</th><td>665708, Иркутская область, г. Братск, Центральный район, проспект Ленина, 35, 2 этаж</td></tr>
+<tr><th>Руководитель</th><td><span class="placeholder">ФИО, должность</span></td></tr>
+<tr><th>Телефон</th><td>+7 950 050-06-85</td></tr>
+</tbody></table>
+
+<h2 id="license">Лицензия</h2>
+<p>Лицензия на осуществление медицинской деятельности № <span class="placeholder">номер</span> от <span class="placeholder">дата</span>, выдана <span class="placeholder">орган</span>. Перечень работ и услуг указан в выписке из реестра лицензий.</p>
+<ul class="files">
+<li><span>Выписка из реестра лицензий</span><span class="meta">PDF, добавить файл</span></li>
+</ul>
+
+<h2 id="contract">Договор на оказание платных медицинских услуг</h2>
+<p>Услуги оказываются по договору в соответствии с Правилами предоставления медицинскими организациями платных медицинских услуг. Основные условия:</p>
+<ul>
+<li>до начала лечения пациент получает план и смету, изменения стоимости согласуются письменно;</li>
+<li>перед вмешательством оформляется информированное добровольное согласие;</li>
+<li>оплата производится после каждого визита или поэтапно для длительного лечения;</li>
+<li>сроки гарантии и сроки службы указаны в отдельном положении о гарантиях.</li>
+</ul>
+<ul class="files">
+<li><span>Образец договора</span><span class="meta">PDF, добавить файл</span></li>
+<li><span>Положение о гарантийных сроках</span><span class="meta">PDF, добавить файл</span></li>
+<li><span>Правила внутреннего распорядка для пациентов</span><span class="meta">PDF, добавить файл</span></li>
+<li><a href="#/ceny">Прайс-лист</a><span class="meta">на сайте</span></li>
+</ul>
+
+<h2 id="staff">Сведения о медицинских работниках</h2>
+<p>Образование, квалификация и стаж каждого врача указаны на странице <a href="#/vrachi">«Врачи»</a>.</p>
+
+<h2 id="control">Контролирующие органы</h2>
+<ul>
+<li>Территориальный орган Росздравнадзора по Иркутской области: <span class="placeholder">адрес, телефон</span></li>
+<li>Министерство здравоохранения Иркутской области: <span class="placeholder">адрес, телефон</span></li>
+<li>Управление Роспотребнадзора по Иркутской области: <span class="placeholder">адрес, телефон</span></li>
+</ul>
+<p class="small muted">Раздел подготовлен как макет. Состав документов и формулировки нужно сверить с юристом клиники перед публикацией.</p>
+</div></div>
+</section>
+<section class="view" id="view-politika" data-view="politika" data-title="Политика обработки персональных данных: Левита-Дент">
+<section class="page-head"><div class="container">
+<nav class="crumbs" aria-label="Навигация"><a href="#/">Главная</a> / Политика</nav>
+<h1>Политика обработки персональных данных</h1>
+<p class="lead">Как мы собираем, храним и защищаем данные пациентов и посетителей сайта.</p>
+</div></section>
+<div class="section"><div class="container prose">
+<p class="notice notice--demo">Шаблон для концепта. Перед запуском текст должен утвердить руководитель клиники, а проверить юрист.</p>
+<h2>1. Кто обрабатывает данные</h2>
+<p>Оператор: ООО «Левита-Дент», ИНН 3804040295, ОГРН 1073804003371, адрес: 665708, Иркутская область, г. Братск, Центральный район, проспект Ленина, 35, 2 этаж. Ответственный за обработку данных: <span class="placeholder">ФИО, e-mail</span>.</p>
+<h2>2. Какие данные мы собираем через сайт</h2>
+<ul><li>имя и номер телефона из формы онлайн-записи;</li><li>выбранные услуга, врач, дата и время приёма;</li><li>комментарий, если вы его оставили;</li><li>технические данные: cookie, IP-адрес, сведения о браузере, если подключена веб-аналитика.</li></ul>
+<p>Сведения о здоровье через сайт мы не запрашиваем. Медицинская информация собирается на приёме и хранится в медицинской карте по правилам законодательства об охране здоровья.</p>
+<h2>3. Зачем</h2>
+<ul><li>чтобы записать вас на приём и подтвердить визит;</li><li>чтобы напомнить о приёме или перенести его;</li><li>чтобы ответить на ваш вопрос.</li></ul>
+<h2>4. Основания и сроки</h2>
+<p>Данные обрабатываются на основании вашего согласия. Данные из формы записи хранятся <span class="placeholder">срок</span>, после чего удаляются. Данные хранятся на серверах, расположенных в России.</p>
+<h2>5. Кому передаём</h2>
+<p>Данные не передаются третьим лицам, кроме случаев, предусмотренных законом. Если запись ведётся через внешнюю программу расписания, её оператор указывается здесь: <span class="placeholder">название сервиса</span>.</p>
+<h2>6. Ваши права</h2>
+<p>Вы можете узнать, какие данные мы храним, потребовать их исправить или удалить, отозвать согласие. Напишите на <span class="placeholder">e-mail</span> или позвоните +7 950 050-06-85. Мы ответим в сроки, установленные законом.</p>
+<h2>7. Как защищаем</h2>
+<p>Доступ к данным есть только у сотрудников, которым он нужен для работы. Сайт работает по защищённому протоколу HTTPS.</p>
+<h2 id="consent">Согласие на обработку персональных данных</h2>
+<p>Отправляя форму записи, я даю ООО «Левита-Дент» согласие на обработку моих имени и номера телефона для записи на приём и связи со мной. Согласие действует до достижения цели обработки или до его отзыва. Отозвать согласие можно, написав на <span class="placeholder">e-mail</span>.</p>
+<p class="small muted">Редакция от <span class="placeholder">дд.мм.гггг</span>.</p>
+</div></div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand " href="#/" aria-label="Левита-Дент, на главную"><svg class="brand-mark" viewBox="-32 -32 64 66" aria-hidden="true" focusable="false">
+<g fill="currentColor">
+<path id="lf-f" d="M0 -3 C -3 -9 -15 -11 -15 -20 C -15 -27 -6 -30 0 -23 C 6 -30 15 -27 15 -20 C 15 -11 3 -9 0 -3 Z"/>
+<use href="#lf-f" transform="rotate(90)"/><use href="#lf-f" transform="rotate(180)"/><use href="#lf-f" transform="rotate(270)"/>
+</g>
+<path d="M-5.5 -21.5 C -5.5 -25 -2 -25.5 0 -23.5 C 2 -25.5 5.5 -25 5.5 -21.5 C 5.5 -18 3.8 -16 3.2 -12.5 C 2.8 -10.5 1.4 -10.6 1 -12.5 L 0 -15.5 L -1 -12.5 C -1.4 -10.6 -2.8 -10.5 -3.2 -12.5 C -3.8 -16 -5.5 -18 -5.5 -21.5 Z" fill="none" stroke="var(--logo-cut, #EEF3EA)" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M3 3 C 9 9 15 16 22 27" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+</svg><span class="brand-word"><span class="brand-name">Левита</span><span class="brand-sub">дент</span></span></a>
+        <p>Братск, проспект Ленина, 35, 2 этаж</p>
+        <p><a class="footer-phone" href="tel:+79500500685">+7 950 050-06-85</a><br><a href="https://wa.me/79500500685" rel="noopener">Написать в WhatsApp</a></p>
+      </div>
+      <div>
+        <h2>Пациентам</h2>
+        <ul>
+          <li><a href="#/uslugi">Услуги</a></li>
+          <li><a href="#/ceny">Цены</a></li>
+          <li><a href="#/vrachi">Врачи</a></li>
+          <li><a href="#/zapis">Онлайн-запись</a></li>
+          <li><a href="#/kontakty">Как добраться</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Документы</h2>
+        <ul>
+          <li><a href="#/dokumenty/license">Лицензия</a></li>
+          <li><a href="#/dokumenty/contract">Договор на платные услуги</a></li>
+          <li><a href="#/politika">Политика обработки персональных данных</a></li>
+          <li><a href="#/politika/consent">Согласие на обработку данных</a></li>
+          <li><a href="#/dokumenty/control">Контролирующие органы</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Режим работы</h2>
+        <table class="hours"><tbody>
+          <tr data-wd="0,1,2,3,4"><td>Пн–пт</td><td>10:00–19:00</td></tr>
+          <tr data-wd="5"><td>Суббота</td><td>10:00–17:00</td></tr>
+          <tr data-wd="6"><td>Воскресенье</td><td>выходной</td></tr>
+        </tbody></table>
+        <p class="xsmall" style="margin-top:16px">ООО «Левита-Дент», ИНН 3804040295, ОГРН 1073804003371</p>
+      </div>
+    </div>
+    <p class="warning">Имеются противопоказания. Необходима консультация специалиста</p>
+    <div class="footer-bottom">
+      <span>© 2007–2026 ООО «Левита-Дент»</span>
+      <!-- Подпись автора концепта для портфолио: впишите своё имя или студию -->
+      <span>Дизайн-концепт для портфолио. Врачи, цены и расписание демонстрационные.</span>
+    </div>
+  </div>
+</footer>
+<div class="mobile-bar">
+  <a class="btn btn-ghost" href="tel:+79500500685">Позвонить</a>
+  <a class="btn btn-primary" href="#/zapis">Записаться онлайн</a>
+</div>
+<script>window.LD_DATA = {"clinic": {"name": "Левита-Дент", "legal": "ООО «Левита-Дент»", "inn": "3804040295", "ogrn": "1073804003371", "city": "Братск", "address": "проспект Ленина, 35, 2 этаж", "address_full": "665708, Иркутская область, г. Братск, Центральный район, проспект Ленина, 35, 2 этаж", "phone": "+7 950 050-06-85", "phone_href": "tel:+79500500685", "wa": "https://wa.me/79500500685", "gis": "https://2gis.ru/bratsk/firm/7178140187101137", "gis_reviews": "https://2gis.ru/bratsk/firm/7178140187101137/tab/reviews", "rating": "4,5", "ratings_count": "180", "reviews_count": "107", "since": 2007}, "doctors": [{"id": "safronova", "name": "Ирина Викторовна Сафронова", "short": "Сафронова И. В.", "role": "Главный врач, стоматолог-терапевт", "spec": ["therapy", "diag"], "days": [0, 2, 4], "shift": [10, 15], "exp": "24 года"}, {"id": "guselnikov", "name": "Андрей Николаевич Гусельников", "short": "Гусельников А. Н.", "role": "Хирург-имплантолог", "spec": ["surgery", "implant", "diag"], "days": [1, 3, 5], "shift": [10, 19], "exp": "18 лет"}, {"id": "maltsev", "name": "Олег Сергеевич Мальцев", "short": "Мальцев О. С.", "role": "Стоматолог-ортопед", "spec": ["prosthetics", "implant", "aesthetic", "diag"], "days": [0, 1, 3], "shift": [13, 19], "exp": "16 лет"}, {"id": "kravets", "name": "Наталья Юрьевна Кравец", "short": "Кравец Н. Ю.", "role": "Ортодонт", "spec": ["ortho", "diag"], "days": [1, 4, 5], "shift": [10, 16], "exp": "13 лет"}, {"id": "belozerova", "name": "Екатерина Андреевна Белозёрова", "short": "Белозёрова Е. А.", "role": "Детский стоматолог", "spec": ["kids"], "days": [0, 2, 4, 5], "shift": [10, 15], "exp": "8 лет"}, {"id": "shestakova", "name": "Дарья Игоревна Шестакова", "short": "Шестакова Д. И.", "role": "Стоматолог-терапевт", "spec": ["therapy", "aesthetic"], "days": [1, 2, 3, 4], "shift": [14, 19], "exp": "6 лет"}, {"id": "popova", "name": "Марина Олеговна Попова", "short": "Попова М. О.", "role": "Гигиенист стоматологический", "spec": ["hygiene"], "days": [0, 1, 2, 3, 4, 5], "shift": [10, 16], "exp": "11 лет"}], "reasons": [{"id": "pain", "title": "Болит зуб", "spec": "therapy", "minutes": 60, "hint": "Острая боль? Позвоните, примем в день обращения."}, {"id": "checkup", "title": "Осмотр и план лечения", "spec": "therapy", "minutes": 40, "hint": "Осмотр, снимки при необходимости, план и смета."}, {"id": "hygiene", "title": "Профессиональная чистка", "spec": "hygiene", "minutes": 60, "hint": "Ультразвук, Air Flow, полировка, фторирование."}, {"id": "surgery", "title": "Удалить зуб", "spec": "surgery", "minutes": 40, "hint": "Включая зубы мудрости."}, {"id": "implant", "title": "Имплантация", "spec": "implant", "minutes": 40, "hint": "Консультация хирурга и план на снимке."}, {"id": "prosthetics", "title": "Коронки и протезы", "spec": "prosthetics", "minutes": 40, "hint": "Консультация ортопеда с расчётом сметы."}, {"id": "aesthetic", "title": "Виниры и реставрация", "spec": "aesthetic", "minutes": 40, "hint": "Обсудим форму и цвет, покажем варианты."}, {"id": "ortho", "title": "Брекеты и прикус", "spec": "ortho", "minutes": 40, "hint": "Взрослые и дети с 6 лет."}, {"id": "kids", "title": "Приём ребёнка", "spec": "kids", "minutes": 40, "hint": "Первый визит без лечения, если ребёнок не готов."}]};</script>
+<script>/* Левита-Дент: общий скрипт. Время клиники: Asia/Irkutsk (UTC+8). */
+(function () {
+  "use strict";
+  var D = window.LD_DATA;
+  var TZ = "Asia/Irkutsk";
+  var WD_SHORT = ["пн", "вт", "ср", "чт", "пт", "сб", "вс"];
+  var WD_IN = ["в понедельник", "во вторник", "в среду", "в четверг", "в пятницу", "в субботу", "в воскресенье"];
+  var MONTHS_GEN = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"];
+  var MONTHS_SHORT = ["янв", "фев", "мар", "апр", "мая", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"];
+
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+
+  /* Текущие дата и время в Братске */
+  function now() {
+    var parts = {};
+    new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: false })
+      .formatToParts(new Date()).forEach(function (p) { parts[p.type] = p.value; });
+    var h = parseInt(parts.hour, 10) % 24;
+    return { date: parts.year + "-" + parts.month + "-" + parts.day, h: h, m: parseInt(parts.minute, 10), mins: h * 60 + parseInt(parts.minute, 10) };
+  }
+  function ymd(s) { var a = s.split("-"); return [parseInt(a[0], 10), parseInt(a[1], 10), parseInt(a[2], 10)]; }
+  function addDays(s, n) { var a = ymd(s); var t = new Date(Date.UTC(a[0], a[1] - 1, a[2] + n)); return t.toISOString().slice(0, 10); }
+  function weekday(s) { var a = ymd(s); return (new Date(Date.UTC(a[0], a[1] - 1, a[2])).getUTCDay() + 6) % 7; }
+  function diffDays(a, b) { var x = ymd(a), y = ymd(b); return Math.round((Date.UTC(y[0], y[1] - 1, y[2]) - Date.UTC(x[0], x[1] - 1, x[2])) / 864e5); }
+  function fmtTime(mins) { return pad(Math.floor(mins / 60)) + ":" + pad(mins % 60); }
+  function dayLabel(s) {
+    var d = diffDays(now().date, s);
+    if (d === 0) return "Сегодня";
+    if (d === 1) return "Завтра";
+    var a = ymd(s);
+    return WD_SHORT[weekday(s)].replace(/^./, function (c) { return c.toUpperCase(); }) + ", " + a[2] + " " + MONTHS_GEN[a[1] - 1];
+  }
+  function longDate(s) { var a = ymd(s); return a[2] + " " + MONTHS_GEN[a[1] - 1] + ", " + ["понедельник", "вторник", "среда", "четверг", "пятница", "суббота", "воскресенье"][weekday(s)]; }
+
+  /* Режим клиники: пн–пт 10–19, сб 10–17, вс выходной */
+  function clinicHours(wd) { if (wd < 5) return [10, 19]; if (wd === 5) return [10, 17]; return null; }
+  function doctorHours(doc, wd) {
+    var ch = clinicHours(wd);
+    if (!ch || doc.days.indexOf(wd) === -1) return null;
+    var s = Math.max(doc.shift[0], ch[0]), e = Math.min(doc.shift[1], ch[1]);
+    return e - s >= 1 ? [s, e] : null;
+  }
+  /* Детерминированная «занятость», чтобы демо-расписание не прыгало при перезагрузке */
+  function hash(str) { var h = 2166136261; for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0); }
+  function slotsFor(doc, date) {
+    var wd = weekday(date), hrs = doctorHours(doc, wd), out = [];
+    if (!hrs) return out;
+    var n = now(), dd = diffDays(n.date, date);
+    if (dd < 0) return out;
+    var busyPct = dd <= 1 ? 72 : dd <= 4 ? 55 : 38;
+    for (var m = hrs[0] * 60; m <= hrs[1] * 60 - 30; m += 30) {
+      if (dd === 0 && m <= n.mins + 60) continue;
+      var free = (hash(doc.id + date + m) % 100) >= busyPct;
+      out.push({ mins: m, time: fmtTime(m), free: free, doctor: doc.id });
+    }
+    return out;
+  }
+  function doctorsBySpec(spec) { return D.doctors.filter(function (d) { return !spec || d.spec.indexOf(spec) !== -1; }); }
+  function doctorById(id) { for (var i = 0; i < D.doctors.length; i++) if (D.doctors[i].id === id) return D.doctors[i]; return null; }
+  function nearestFor(doc, from, days) {
+    var start = from || now().date;
+    for (var i = 0; i < (days || 21); i++) {
+      var d = addDays(start, i), s = slotsFor(doc, d).filter(function (x) { return x.free; });
+      if (s.length) return { date: d, time: s[0].time, mins: s[0].mins, doctor: doc.id };
+    }
+    return null;
+  }
+
+  function openStatus() {
+    var n = now(), wd = weekday(n.date), ch = clinicHours(wd);
+    if (ch && n.mins >= ch[0] * 60 && n.mins < ch[1] * 60) return { open: true, text: "Открыто до " + ch[1] + ":00" };
+    if (ch && n.mins < ch[0] * 60) return { open: false, text: "Откроемся сегодня в " + ch[0] + ":00" };
+    for (var i = 1; i < 8; i++) {
+      var d = addDays(n.date, i), c = clinicHours(weekday(d));
+      if (c) return { open: false, text: "Откроемся " + (i === 1 ? "завтра" : WD_IN[weekday(d)]) + " в " + c[0] + ":00" };
+    }
+    return { open: false, text: "" };
+  }
+
+  window.LD = {
+    now: now, addDays: addDays, weekday: weekday, diffDays: diffDays, dayLabel: dayLabel, longDate: longDate,
+    fmtTime: fmtTime, slotsFor: slotsFor, doctorsBySpec: doctorsBySpec, doctorById: doctorById, nearestFor: nearestFor,
+    clinicHours: clinicHours, WD_SHORT: WD_SHORT, MONTHS_SHORT: MONTHS_SHORT, MONTHS_GEN: MONTHS_GEN, pad: pad
+  };
+
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  window.LD.esc = esc;
+
+  document.addEventListener("DOMContentLoaded", function () {
+    /* Мобильное меню */
+    var toggle = document.querySelector(".nav-toggle"), nav = document.getElementById("main-nav");
+    if (toggle && nav) {
+      var setOpen = function (open) {
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        nav.classList.toggle("is-open", open);
+        document.body.classList.toggle("nav-open", open);
+      };
+      toggle.addEventListener("click", function () { setOpen(toggle.getAttribute("aria-expanded") !== "true"); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape" && nav.classList.contains("is-open")) { setOpen(false); toggle.focus(); } });
+      window.addEventListener("resize", function () { if (window.innerWidth > 900) setOpen(false); });
+    }
+
+    /* Статус «открыто / закрыто» */
+    var st = openStatus();
+    document.querySelectorAll("[data-open-status]").forEach(function (el) { el.textContent = st.text; el.classList.toggle("is-open", st.open); });
+
+    /* Подсветка сегодняшнего дня в таблице часов */
+    var wdToday = weekday(now().date);
+    document.querySelectorAll(".hours tr[data-wd]").forEach(function (tr) { if (tr.getAttribute("data-wd").split(",").indexOf(String(wdToday)) !== -1) tr.classList.add("is-today"); });
+
+    /* Ближайшие окна на главной */
+    var list = document.querySelector("[data-nearest]");
+    if (list) {
+      setTimeout(function () {
+        var items = D.doctors.map(function (d) { return nearestFor(d); }).filter(Boolean)
+          .sort(function (a, b) { return a.date === b.date ? a.mins - b.mins : (a.date < b.date ? -1 : 1); }).slice(0, 4);
+        list.innerHTML = items.map(function (s) {
+          var doc = doctorById(s.doctor);
+          var href = "#/zapis?doctor=" + doc.id + "&date=" + s.date + "&time=" + s.time;
+          return '<li><a class="slot-link" href="' + href + '"><span class="slot-when">' + s.time + "<small>" + dayLabel(s.date) + '</small></span><span class="slot-who">' + esc(doc.short) + "<br>" + esc(doc.role) + '</span><span class="slot-go">Выбрать</span></a></li>';
+        }).join("");
+        list.setAttribute("aria-busy", "false");
+      }, 450);
+    }
+
+    /* Ближайшее время в карточках врачей */
+    document.querySelectorAll("[data-doc-nearest]").forEach(function (el) {
+      var doc = doctorById(el.getAttribute("data-doc-nearest")), s = doc && nearestFor(doc);
+      el.textContent = s ? "Ближайшее время: " + dayLabel(s.date).toLowerCase() + ", " + s.time : "Свободных окон на 3 недели нет, позвоните";
+    });
+
+    /* Фильтр врачей */
+    var docFilter = document.querySelector("[data-doc-filter]");
+    if (docFilter) {
+      docFilter.addEventListener("click", function (e) {
+        var b = e.target.closest("button"); if (!b) return;
+        docFilter.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        var spec = b.getAttribute("data-spec");
+        document.querySelectorAll(".doc[data-spec]").forEach(function (li) { li.hidden = !!spec && li.getAttribute("data-spec").split(" ").indexOf(spec) === -1; });
+      });
+    }
+
+    /* Прайс: поиск и категории */
+    var tools = document.querySelector("[data-price-tools]");
+    if (tools) {
+      var input = tools.querySelector("input"), chips = tools.querySelector(".chips"), empty = document.querySelector("[data-price-empty]"), counter = document.querySelector("[data-price-count]");
+      var activeCat = "";
+      var rows = Array.prototype.slice.call(document.querySelectorAll(".price-group tbody tr"));
+      rows.forEach(function (r) { r._name = r.cells[0].textContent; });
+      var apply = function () {
+        var q = input.value.trim().toLowerCase().replace(/ё/g, "е"), shown = 0;
+        document.querySelectorAll(".price-group").forEach(function (g) {
+          var catOk = !activeCat || g.getAttribute("data-cat") === activeCat, any = 0;
+          g.querySelectorAll("tbody tr").forEach(function (r) {
+            var name = r._name, hay = name.toLowerCase().replace(/ё/g, "е"), ok = catOk && (!q || hay.indexOf(q) !== -1);
+            r.classList.toggle("is-hidden", !ok);
+            if (ok) {
+              any++;
+              if (q) { var i = hay.indexOf(q); r.cells[0].innerHTML = esc(name.slice(0, i)) + "<mark>" + esc(name.slice(i, i + q.length)) + "</mark>" + esc(name.slice(i + q.length)); }
+              else r.cells[0].textContent = name;
+            }
+          });
+          g.classList.toggle("is-hidden", any === 0);
+          shown += any;
+        });
+        empty.hidden = shown !== 0;
+        counter.textContent = shown + " " + plural(shown, ["позиция", "позиции", "позиций"]);
+      };
+      input.addEventListener("input", apply);
+      chips.addEventListener("click", function (e) {
+        var b = e.target.closest("button"); if (!b) return;
+        activeCat = b.getAttribute("data-cat");
+        chips.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        apply();
+      });
+      apply();
+    }
+
+    /* Оглавление на странице услуг */
+    var toc = document.querySelector(".toc");
+    if (toc && "IntersectionObserver" in window) {
+      var links = toc.querySelectorAll("a");
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) links.forEach(function (a) { a.classList.toggle("is-active", a.getAttribute("href") === "#/uslugi/" + en.target.id); });
+        });
+      }, { rootMargin: "-30% 0px -60% 0px" });
+      document.querySelectorAll(".svc[id]").forEach(function (s) { io.observe(s); });
+    }
+  });
+
+  function plural(n, f) { var a = n % 10, b = n % 100; return f[a === 1 && b !== 11 ? 0 : a >= 2 && a <= 4 && (b < 10 || b >= 20) ? 1 : 2]; }
+  window.LD.plural = plural;
+})();
+</script>
+<script>/* Онлайн-запись: повод, врач, время, контакты, подтверждение.
+   Демо-режим: заявка сохраняется только в браузере (localStorage). */
+(function () {
+  "use strict";
+  var D = window.LD_DATA, L = window.LD, esc = L.esc;
+  var KEY = "ld-booking";
+  var DAYS = 14;
+  var state = { reason: null, doctor: null, date: null, time: null, anyDoctor: false };
+  var root, stepEls, navItems, current = 1;
+
+  function reasonById(id) { for (var i = 0; i < D.reasons.length; i++) if (D.reasons[i].id === id) return D.reasons[i]; return null; }
+  function $(sel, el) { return (el || root).querySelector(sel); }
+
+  function go(n) {
+    current = n;
+    stepEls.forEach(function (s) { s.classList.toggle("is-current", +s.getAttribute("data-step") === n); });
+    navItems.forEach(function (li, i) {
+      li.classList.toggle("is-current", i + 1 === n);
+      li.classList.toggle("is-done", i + 1 < n);
+      if (i + 1 === n) li.setAttribute("aria-current", "step"); else li.removeAttribute("aria-current");
+    });
+    if (n === 2) renderDoctors();
+    if (n === 3) renderDates();
+    renderSummary();
+    var h = $('[data-step="' + n + '"] h2');
+    if (h && root.offsetParent !== null) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+    var top = root.getBoundingClientRect().top + window.scrollY - 90;
+    if (window.scrollY > top) window.scrollTo({ top: top, behavior: "smooth" });
+  }
+
+  /* Шаг 1: повод */
+  function renderReasons() {
+    $("[data-reasons]").innerHTML = D.reasons.map(function (r) {
+      return '<li class="option"><label><input type="radio" name="reason" value="' + r.id + '"' + (state.reason === r.id ? " checked" : "") + '>' +
+        '<span class="body"><span class="t">' + esc(r.title) + '</span><span class="d">' + esc(r.hint) + "</span></span>" +
+        '<span class="aside">' + r.minutes + " мин</span></label></li>";
+    }).join("");
+    $("[data-next-1]").disabled = !state.reason;
+    root.querySelectorAll('input[name="reason"]').forEach(function (inp) {
+      inp.addEventListener("change", function () {
+        if (state.reason !== inp.value) { state.doctor = null; state.date = null; state.time = null; state.anyDoctor = false; }
+        state.reason = inp.value; renderSummary();
+        $("[data-next-1]").disabled = false;
+      });
+      /* Мышью и пальцем шаг переключается сам, с клавиатуры кнопкой «Дальше» */
+      inp.closest("label").addEventListener("click", function (ev) { if (ev.detail > 0) setTimeout(function () { if (state.reason && current === 1) go(2); }, 180); });
+    });
+  }
+
+  /* Шаг 2: врач */
+  function renderDoctors() {
+    var r = reasonById(state.reason), docs = L.doctorsBySpec(r ? r.spec : null);
+    var html = "";
+    var best = docs.map(function (d) { return L.nearestFor(d); }).filter(Boolean).sort(function (a, b) { return a.date === b.date ? a.mins - b.mins : (a.date < b.date ? -1 : 1); })[0];
+    if (docs.length > 1) {
+      html += '<li class="option"><label><input type="radio" name="doctor" value="_any"' + (state.anyDoctor ? " checked" : "") + '><span class="body"><span class="t">Любой врач, ближайшее время</span><span class="d">Подберём того, кто свободен раньше</span></span><span class="aside">' + (best ? L.dayLabel(best.date).toLowerCase() + ", " + best.time : "") + "</span></label></li>";
+    }
+    html += docs.map(function (d) {
+      var n = L.nearestFor(d);
+      return '<li class="option"><label><input type="radio" name="doctor" value="' + d.id + '"' + (!state.anyDoctor && state.doctor === d.id ? " checked" : "") + '>' +
+        '<span class="body"><span class="t">' + esc(d.name) + '</span><span class="d">' + esc(d.role) + ", стаж " + esc(d.exp) + '</span></span><span class="aside">' + (n ? L.dayLabel(n.date).toLowerCase() + ", " + n.time : "нет окон") + "</span></label></li>";
+    }).join("");
+    $("[data-doctors]").innerHTML = html;
+    $("[data-reason-title]").textContent = r ? r.title.toLowerCase() : "";
+    $("[data-next-2]").disabled = !(state.doctor || state.anyDoctor);
+    root.querySelectorAll('input[name="doctor"]').forEach(function (inp) {
+      inp.addEventListener("change", function () {
+        state.anyDoctor = inp.value === "_any";
+        state.doctor = state.anyDoctor ? null : inp.value;
+        state.date = null; state.time = null; state.slotDoctor = null; renderSummary();
+        $("[data-next-2]").disabled = false;
+      });
+      inp.closest("label").addEventListener("click", function (ev) { if (ev.detail > 0) setTimeout(function () { if ((state.doctor || state.anyDoctor) && current === 2) go(3); }, 180); });
+    });
+  }
+
+  function candidateDocs() {
+    if (state.anyDoctor) { var r = reasonById(state.reason); return L.doctorsBySpec(r ? r.spec : null); }
+    var d = L.doctorById(state.doctor); return d ? [d] : [];
+  }
+  function freeSlots(date) {
+    var map = {};
+    candidateDocs().forEach(function (d) {
+      L.slotsFor(d, date).forEach(function (s) { if (s.free && !map[s.time]) map[s.time] = s; });
+    });
+    return Object.keys(map).sort().map(function (k) { return map[k]; });
+  }
+
+  /* Шаг 3: дата и время */
+  function renderDates() {
+    var start = L.now().date, html = "", firstAvail = null;
+    for (var i = 0; i < DAYS; i++) {
+      var d = L.addDays(start, i), n = freeSlots(d).length, parts = d.split("-");
+      if (n && !firstAvail) firstAvail = d;
+      html += '<button type="button" class="date-btn" data-date="' + d + '"' + (n ? "" : " disabled") + ' aria-pressed="' + (state.date === d) + '" aria-label="' + L.longDate(d) + (n ? ", свободно " + n : ", нет свободного времени") + '">' +
+        '<span class="wd">' + (i === 0 ? "сегодня" : L.WD_SHORT[L.weekday(d)]) + '</span><span class="dn">' + parseInt(parts[2], 10) + '</span><span class="mo">' + L.MONTHS_SHORT[parseInt(parts[1], 10) - 1] + "</span></button>";
+    }
+    var box = $("[data-dates]");
+    box.innerHTML = html;
+    if (!state.date || !freeSlots(state.date).length) state.date = firstAvail;
+    box.querySelectorAll(".date-btn").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-date") === state.date ? "true" : "false");
+      b.addEventListener("click", function () {
+        state.date = b.getAttribute("data-date"); state.time = null; state.slotDoctor = null;
+        box.querySelectorAll(".date-btn").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        renderTimes(true); renderSummary();
+      });
+    });
+    var sel = box.querySelector('[aria-pressed="true"]');
+    if (sel) box.scrollLeft = Math.max(0, sel.offsetLeft - box.offsetLeft - 12);
+    renderTimes(true);
+  }
+  function renderTimes(withSkeleton) {
+    var box = $("[data-times]"), label = $("[data-times-label]");
+    $("[data-next-3]").disabled = !state.time;
+    if (!state.date) { box.innerHTML = '<p class="muted">На ближайшие две недели свободного времени нет. Позвоните, подберём окно вручную.</p>'; label.textContent = ""; return; }
+    label.textContent = L.longDate(state.date);
+    var draw = function () {
+      var slots = freeSlots(state.date);
+      box.innerHTML = slots.map(function (s) {
+        var doc = L.doctorById(s.doctor);
+        return '<button type="button" class="time-btn" data-time="' + s.time + '" data-doc="' + s.doctor + '" aria-pressed="' + (state.time === s.time) + '">' + s.time + (state.anyDoctor ? "<small>" + esc(doc.short.split(" ")[0]) + "</small>" : "") + "</button>";
+      }).join("");
+      box.setAttribute("aria-busy", "false");
+      box.querySelectorAll(".time-btn").forEach(function (b) {
+        b.addEventListener("click", function () {
+          state.time = b.getAttribute("data-time");
+          if (state.anyDoctor) state.slotDoctor = b.getAttribute("data-doc");
+          box.querySelectorAll(".time-btn").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+          $("[data-next-3]").disabled = false; renderSummary();
+        });
+      });
+    };
+    if (withSkeleton) {
+      box.setAttribute("aria-busy", "true");
+      box.innerHTML = new Array(8).join('<span class="skeleton time-skel"></span>');
+      setTimeout(draw, 380);
+    } else draw();
+  }
+
+  function chosenDoctor() { return L.doctorById(state.anyDoctor ? state.slotDoctor : state.doctor); }
+
+  function renderSummary() {
+    var r = reasonById(state.reason), d = chosenDoctor();
+    var v = function (x) { return x ? esc(x) : '<span class="empty-v">не выбрано</span>'; };
+    $("[data-summary]").innerHTML =
+      "<dt>Повод</dt><dd>" + v(r && r.title) + "</dd>" +
+      "<dt>Врач</dt><dd>" + (state.anyDoctor && !d ? "Любой свободный" : v(d && d.name)) + "</dd>" +
+      "<dt>Дата и время</dt><dd>" + (state.date && state.time ? esc(L.longDate(state.date) + ", " + state.time) : v(null)) + "</dd>" +
+      "<dt>Адрес</dt><dd>" + esc(D.clinic.city + ", " + D.clinic.address) + "</dd>";
+  }
+
+  /* Шаг 4: контакты */
+  function phoneDigits(v) { var d = v.replace(/\D/g, ""); if (d[0] === "8" || d[0] === "7") d = d.slice(1); return d.slice(0, 10); }
+  function formatPhone(v) {
+    var d = phoneDigits(v), out = "+7";
+    if (d.length) out += " " + d.slice(0, 3);
+    if (d.length > 3) out += " " + d.slice(3, 6);
+    if (d.length > 6) out += "-" + d.slice(6, 8);
+    if (d.length > 8) out += "-" + d.slice(8, 10);
+    return out;
+  }
+  function setErr(id, on) { var el = document.getElementById(id).closest(".field, .check"); el.classList.toggle("has-error", on); document.getElementById(id).setAttribute("aria-invalid", on ? "true" : "false"); }
+  function validate() {
+    var name = $("#b-name").value.trim(), phone = phoneDigits($("#b-phone").value), consent = $("#b-consent").checked, errs = [];
+    setErr("b-name", name.length < 2); if (name.length < 2) errs.push("укажите имя");
+    setErr("b-phone", phone.length !== 10); if (phone.length !== 10) errs.push("проверьте телефон");
+    setErr("b-consent", !consent); if (!consent) errs.push("нужно согласие на обработку данных");
+    var sum = $("[data-errors]");
+    if (errs.length) { sum.hidden = false; sum.textContent = "Чтобы записаться, " + errs.join(", ") + "."; }
+    else sum.hidden = true;
+    return !errs.length;
+  }
+
+  function icsFor(b) {
+    var p = b.date.split("-"), t = b.time.split(":");
+    var start = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2], +t[0] - 8, +t[1]));
+    var end = new Date(start.getTime() + (b.minutes || 40) * 60000);
+    var f = function (x) { return x.toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z"; };
+    var txt = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Levita-Dent concept//RU", "BEGIN:VEVENT",
+      "UID:" + start.getTime() + "-" + b.doctor + "@levita-dent.concept", "DTSTAMP:" + f(new Date()),
+      "DTSTART:" + f(start), "DTEND:" + f(end), "SUMMARY:Левита-Дент: " + b.reasonTitle,
+      "DESCRIPTION:Врач: " + b.doctorName + ". Телефон клиники: " + D.clinic.phone,
+      "LOCATION:" + D.clinic.city + "\\, " + D.clinic.address.replace(/,/g, "\\,"),
+      "BEGIN:VALARM", "TRIGGER:-PT2H", "ACTION:DISPLAY", "DESCRIPTION:Приём в Левита-Дент", "END:VALARM",
+      "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+    return "data:text/calendar;charset=utf-8," + encodeURIComponent(txt);
+  }
+
+  function showDone(b) {
+    stepEls.forEach(function (s) { s.classList.remove("is-current"); });
+    root.querySelector(".steps-nav").hidden = true;
+    var done = $('[data-step="5"]');
+    done.classList.add("is-current");
+    $("[data-done-list]").innerHTML =
+      "<li><b>Когда</b><span>" + esc(L.longDate(b.date) + ", " + b.time) + "</span></li>" +
+      "<li><b>Врач</b><span>" + esc(b.doctorName) + "</span></li>" +
+      "<li><b>Повод</b><span>" + esc(b.reasonTitle) + "</span></li>" +
+      "<li><b>Пациент</b><span>" + esc(b.name + ", " + b.phone) + "</span></li>" +
+      "<li><b>Адрес</b><span>" + esc(D.clinic.city + ", " + D.clinic.address) + "</span></li>";
+    $("[data-ics]").setAttribute("href", icsFor(b));
+    $("[data-summary-box]").hidden = true;
+    var h = done.querySelector("h2"); h.setAttribute("tabindex", "-1"); h.focus();
+  }
+
+  function stored() {
+    try {
+      var b = JSON.parse(localStorage.getItem(KEY) || "null");
+      if (!b) return null;
+      var n = L.now();
+      if (L.diffDays(n.date, b.date) < 0) { localStorage.removeItem(KEY); return null; }
+      return b;
+    } catch (e) { return null; }
+  }
+
+  function init() {
+    root = document.querySelector("[data-booking]");
+    if (!root) return;
+    stepEls = Array.prototype.slice.call(root.querySelectorAll(".step"));
+    navItems = Array.prototype.slice.call(root.querySelectorAll(".steps-nav li"));
+
+    /* Уже есть запись */
+    var exBox = document.querySelector("[data-existing]");
+    if (exBox) exBox.querySelector("[data-cancel]").addEventListener("click", function () {
+      localStorage.removeItem(KEY);
+      exBox.querySelector("[data-existing-text]").textContent = "Запись отменена. Можно выбрать новое время ниже.";
+      this.hidden = true;
+    });
+    refreshExisting();
+
+    renderReasons();
+    renderSummary();
+
+    root.querySelectorAll("[data-back]").forEach(function (b) { b.addEventListener("click", function () { go(current - 1); }); });
+    $("[data-next-1]").addEventListener("click", function () { if (state.reason) go(2); });
+    $("[data-next-2]").addEventListener("click", function () { if (state.doctor || state.anyDoctor) go(3); });
+    $("[data-next-3]").addEventListener("click", function () { if (state.time) go(4); });
+
+    var phone = $("#b-phone");
+    phone.addEventListener("focus", function () { if (!phone.value) phone.value = "+7 "; });
+    phone.addEventListener("input", function (ev) { if (!(ev.inputType && ev.inputType.indexOf("delete") === 0)) phone.value = formatPhone(phone.value); if (phone.closest(".field").classList.contains("has-error")) setErr("b-phone", phoneDigits(phone.value).length !== 10); });
+    $("#b-name").addEventListener("input", function () { if (this.closest(".field").classList.contains("has-error")) setErr("b-name", this.value.trim().length < 2); });
+    $("#b-consent").addEventListener("change", function () { setErr("b-consent", !this.checked); });
+
+    $("[data-form]").addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!validate()) { var f = root.querySelector('[aria-invalid="true"]'); if (f) f.focus(); return; }
+      var btn = $("[data-submit]");
+      btn.classList.add("is-loading"); btn.textContent = "Отправляем";
+      var r = reasonById(state.reason), d = chosenDoctor();
+      var b = { reason: r.id, reasonTitle: r.title, minutes: r.minutes, doctor: d.id, doctorName: d.name, date: state.date, time: state.time,
+        name: $("#b-name").value.trim(), phone: formatPhone($("#b-phone").value), created: new Date().toISOString() };
+      setTimeout(function () {
+        try { localStorage.setItem(KEY, JSON.stringify(b)); } catch (err) { /* приватный режим */ }
+        showDone(b);
+      }, 700);
+    });
+
+    $("[data-cancel-done]").addEventListener("click", function () {
+      localStorage.removeItem(KEY);
+      $("[data-done-title]").textContent = "Запись отменена";
+      $("[data-done-text]").textContent = "Если захотите выбрать другое время, откройте запись снова.";
+      $("[data-done-actions]").hidden = true;
+    });
+
+  }
+
+  function resetFlow() {
+    state = { reason: null, doctor: null, date: null, time: null, anyDoctor: false };
+    root.querySelector(".steps-nav").hidden = false;
+    $("[data-summary-box]").hidden = false;
+    $("[data-done-actions]").hidden = false;
+    $("[data-done-title]").textContent = "Вы записаны";
+    $("[data-done-text]").textContent = "Администратор позвонит накануне, чтобы подтвердить визит. Возьмите паспорт и снимки, если они есть.";
+    var btn = $("[data-submit]"); btn.classList.remove("is-loading"); btn.textContent = "Записаться";
+    renderReasons();
+    go(1);
+  }
+
+  function refreshExisting() {
+    var box = document.querySelector("[data-existing]"), ex = stored();
+    if (!box) return;
+    box.hidden = !ex;
+    if (ex) {
+      box.querySelector("[data-existing-text]").textContent = "Вы записаны: " + L.longDate(ex.date) + ", " + ex.time + ", " + ex.doctorName + ".";
+      box.querySelector("[data-cancel]").hidden = false;
+    }
+  }
+
+  /* Вход в раздел записи. Параметры: reason, doctor, date, time */
+  function enter(q) {
+    if (!root) return;
+    refreshExisting();
+    var qr = q.get("reason"), qd = q.get("doctor"), qdate = q.get("date"), qt = q.get("time");
+    var finished = $('[data-step="5"]').classList.contains("is-current");
+    if (!qr && !qd) { if (finished) resetFlow(); return; }
+    resetFlow();
+    var doc = qd && L.doctorById(qd);
+    if (doc && !qr) {
+      for (var si = 0; si < doc.spec.length && !qr; si++) {
+        for (var ri = 0; ri < D.reasons.length; ri++) if (D.reasons[ri].spec === doc.spec[si]) { qr = D.reasons[ri].id; break; }
+      }
+    }
+    if (!qr || !reasonById(qr)) return;
+    state.reason = qr; renderReasons(); $("[data-next-1]").disabled = false;
+    if (doc && doc.spec.indexOf(reasonById(qr).spec) !== -1) {
+      state.doctor = doc.id;
+      if (qdate && qt && L.slotsFor(doc, qdate).some(function (s) { return s.free && s.time === qt; })) { state.date = qdate; state.time = qt; }
+      go(3);
+    } else go(2);
+  }
+
+  window.LDBooking = { enter: enter };
+
+  document.addEventListener("DOMContentLoaded", init);
+})();
+</script>
+<script>
+/* Переходы между разделами внутри одной страницы: адреса вида #/ceny, #/uslugi/implant, #/zapis?reason=pain */
+(function () {
+  "use strict";
+  var views = Array.prototype.slice.call(document.querySelectorAll(".view"));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".main-nav a"));
+  function parse() {
+    var h = location.hash || "#/";
+    if (h.indexOf("#/") !== 0) return null;
+    var rest = h.slice(2), q = "", i = rest.indexOf("?");
+    if (i !== -1) { q = rest.slice(i + 1); rest = rest.slice(0, i); }
+    var parts = rest.split("/").filter(Boolean);
+    return { view: parts[0] || "", anchor: parts[1] || "", query: new URLSearchParams(q) };
+  }
+  function show() {
+    var r = parse();
+    if (!r) {
+      if (document.querySelector(".view.is-active")) return;
+      r = { view: "", anchor: "", query: new URLSearchParams() };
+    }
+    var target = null;
+    views.forEach(function (v) { if (v.getAttribute("data-view") === r.view) target = v; });
+    if (!target) { target = views[0]; r.anchor = ""; }
+    views.forEach(function (v) { v.classList.toggle("is-active", v === target); });
+    document.title = target.getAttribute("data-title");
+    navLinks.forEach(function (a) {
+      var on = a.getAttribute("href") === "#/" + r.view && r.view !== "";
+      if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+    document.body.classList.toggle("no-mobile-bar", r.view === "zapis");
+    var nav = document.getElementById("main-nav"), tg = document.querySelector(".nav-toggle");
+    if (nav && nav.classList.contains("is-open")) { nav.classList.remove("is-open"); document.body.classList.remove("nav-open"); tg.setAttribute("aria-expanded", "false"); }
+    if (r.view === "zapis" && window.LDBooking) window.LDBooking.enter(r.query);
+    var el = r.anchor && document.getElementById(r.anchor);
+    if (el && target.contains(el)) {
+      requestAnimationFrame(function () { el.scrollIntoView({ block: "start" }); });
+    } else {
+      window.scrollTo(0, 0);
+      var h1 = target.querySelector("h1");
+      if (h1 && document.activeElement && document.activeElement.tagName === "A") { h1.setAttribute("tabindex", "-1"); h1.focus({ preventScroll: true }); }
+    }
+  }
+  window.addEventListener("hashchange", show);
+  show();
+})();
+</script>
+</body>
+</html>
